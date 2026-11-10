@@ -61,7 +61,7 @@ extra_javascript = [
 
 [project.extra]
 generator = false
-location = "Toronto, Canada · TMU KNH03 (Dungeon)"
+location = "Toronto, Canada · TMU KHN03 (Dungeon)"
 
 # Social icons in the footer
 [[project.extra.social]]
