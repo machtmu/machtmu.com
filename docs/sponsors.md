@@ -129,6 +129,12 @@ MACH is grateful for the support of our sponsors and partners who make our liqui
             <img loading="lazy" decoding="async" src="/sponsors/swagelok-logo-hires.png" alt="Swagelok">
         </span></span>
     </a>
+
+    <a href="https://www.synnaxlabs.com/" target="_blank" class="sponsor-item">
+        <span class="sponsor-logo"><span class="sponsor-logo__crop" style="--logo-ratio:3.75139665;">
+            <img loading="lazy" decoding="async" src="/sponsors/synnax-white-transparent.png" alt="Synnax Labs">
+        </span></span>
+    </a>
     
     <a href="https://www.textreme.com/" target="_blank" class="sponsor-item logo-dark-adapt">
         <span class="sponsor-logo"><span class="sponsor-logo__crop" style="--logo-ratio:6.08000000;">
