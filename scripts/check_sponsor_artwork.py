@@ -68,7 +68,7 @@ with sync_playwright() as p:
             page.on('pageerror', lambda error: errors.append(str(error)))
             page.goto(args.url.rstrip('/')+'/sponsors/', wait_until='domcontentloaded')
             page.wait_for_function('(dark)=>document.body.dataset.mdColorScheme===(dark?"slate":"default")', arg=theme=='dark')
-            assert page.locator('.sponsor-grid > a.sponsor-item').count() == 25
+            assert page.locator('.sponsor-grid > a.sponsor-item').count() == 26
             pratt = page.get_by_role('link', name='Pratt & Whitney', exact=True)
             assert pratt.get_attribute('href') == 'https://www.prattwhitney.com/'
             assert pratt.locator('img').evaluate('(img)=>getComputedStyle(img).filter') == 'none'
