@@ -199,7 +199,7 @@ with sync_playwright() as p:
     control_box=hero.bounding_box();hero_panel=page.locator('.home-hero').bounding_box()
     assert abs(control_box['width']-44)<1 and abs(control_box['height']-44)<1,control_box
     assert abs(hero_panel['x']+hero_panel['width']-control_box['x']-control_box['width']-12)<1 and abs(hero_panel['y']+hero_panel['height']-control_box['y']-control_box['height']-12)<1,(control_box,hero_panel)
-    icon=hero.locator('.hero-motion-icon--play').bounding_box();assert abs(icon['width']-12)<1 and abs(icon['height']-12)<1,icon
+    icon=hero.locator('.hero-motion-icon--play').bounding_box();assert 16<=icon['width']<=control_box['width'] and icon['height']==icon['width'],icon
     hero.click()
     page.wait_for_function('document.querySelector(".hero-bg").readyState>=1')
     page.wait_for_function('document.querySelector("[data-hero-motion]").getAttribute("aria-label")==="Pause hero video"')
@@ -215,6 +215,12 @@ with sync_playwright() as p:
     assert "Seraphina is MACH's project for 2026." in page.locator('.md-content').inner_text()
     card=page.locator('.program-test-grid article').filter(has=page.get_by_role('heading',name='Relight test',exact=True))
     assert card.locator('img').get_attribute('alt')=='Seraphina team at the August 20 Launch Canada relight test'
+    if width==1440:
+     first=page.locator('.program-test-grid article').first.bounding_box()
+     second=card.bounding_box()
+     assert abs(first['height']-second['height'])<1,(first,second)
+   if path=='/SPRINT/':
+    assert page.locator('video.hero-gif').evaluate('v=>v.controls&&!v.autoplay&&v.paused&&v.preload==="none"')
    if path=='/Seraphina/aug-20-hotfire/':
     group=page.get_by_role('img',name='All teams gathered at Launch Canada 2026',exact=True)
     assert group.count()==1
@@ -303,13 +309,37 @@ with sync_playwright() as p:
     assert page.locator('.gare-timeline__caption').evaluate_all('(els)=>els.every(e=>getComputedStyle(e).color==="rgb(255, 255, 255)")')
     assert page.locator('.gare-timeline__media--full-frame, .gare-timeline__media--portrait-context').count()==7
     assert page.locator('.gare-timeline__media--full-frame, .gare-timeline__media--portrait-context').evaluate_all('(els)=>els.every(e=>getComputedStyle(e,"::after").display==="none"&&getComputedStyle(e.parentElement.querySelector(".gare-timeline__caption")).gridRowStart==="caption")')
-    page.locator('[data-filter="project"]').select_option('Seraphina')
-    page.locator('[data-filter="type"]').select_option('hotfire')
-    count=page.locator('.gare-timeline__event:visible').count();assert count==3,count
-    assert page.locator('.gare-timeline__event:visible').first.locator('time').get_attribute('datetime')=='2026-10-04'
-    page.locator('[data-filter="year"]').select_option('2018');assert page.locator('.gare-timeline__event:visible').count()==0
-    page.get_by_role('button',name='Clear filters').click();assert page.locator('.gare-timeline__event:visible').count()>30
-    page.locator('[data-filter="year"]').select_option('2026')
+    jumps=page.locator('.timeline-years a:visible')
+    events=page.locator('.gare-timeline__event:visible')
+    year=page.locator('[data-filter="year"]')
+    project=page.locator('[data-filter="project"]')
+    event_type=page.locator('[data-filter="type"]')
+    assert jumps.all_text_contents()==[str(y) for y in range(2026,2017,-1)]
+    project.select_option('Seraphina')
+    event_type.select_option('hotfire')
+    assert events.count()==3 and events.first.locator('time').get_attribute('datetime')=='2026-10-04'
+    year.select_option('2018')
+    assert events.count()==0 and jumps.count()==0 and page.locator('ol.gare-timeline').is_hidden()
+    year.select_option('2026')
+    event_type.select_option('coldflow')
+    assert jumps.all_text_contents()==['2026'] and events.count()==1
+    assert events.locator('h2 a').get_attribute('href').endswith('/timeline/seraphina-coldflow-2026-07-16/')
+    year.select_option('2023')
+    project.select_option('GAR-E / Spender')
+    event_type.select_option('hotfire')
+    assert jumps.all_text_contents()==['2023'] and events.count()==2
+    assert jumps.evaluate('a=>a.hash==="#year-2023" && a.search===location.search')
+    if width==1440:
+     events.first.locator('h2 a').click()
+     page.wait_for_url(base+'/GAR-E/hotfire-2023-11-19/')
+     page.locator('ol.gare-timeline').wait_for(state='detached')
+     page.wait_for_function('() => history.state?.y === 0')
+     page.go_back()
+     page.locator('ol.gare-timeline[data-filtered]').wait_for()
+     assert events.count()==2 and jumps.all_text_contents()==['2023']
+    page.get_by_role('button',name='Clear filters').click()
+    assert jumps.count()==9 and events.count()==56 and page.evaluate('!location.search')
+    year.select_option('2026')
    if path in ('/Seraphina/','/SPRINT/','/GAR-E/'):
     cards=page.locator('.project-cards > article')
     assert page.locator('.project-cards p, .project-card-more').count()==0,path
@@ -461,7 +491,8 @@ with sync_playwright() as p:
  for width,scheme in [(390,'light'),(390,'dark'),(900,'light'),(900,'dark'),(1440,'light'),(1440,'dark')]:
   for initial in ['/','/team/']:
    ctx=b.new_context(viewport={'width':width,'height':900},color_scheme=scheme,reduced_motion='reduce')
-   page=ctx.new_page();page.goto(base+initial,wait_until='domcontentloaded')
+   # Instant navigation subscribes after the theme loads its sitemap.
+   page=ctx.new_page();page.goto(base+initial,wait_until='networkidle')
    page.evaluate('window.__machHeaderAudit=document.querySelector(".md-header")')
    def check_navigation_logo(home):
     page.wait_for_function('(home)=>document.querySelector(".md-header [data-md-component=logo]").dataset.machHome===String(home)',arg=home)

@@ -28,7 +28,7 @@ The review called for independent verification of every pressure-channel mapping
       <source src="test-stand.mp4" type="video/mp4">
       Your browser does not support embedded video.
     </video>
-    <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem; text-align:center;">Test-stand view<br><a href="https://drive.google.com/file/d/18oSbr0j-MN3bMbZoC3Kc5iHFvOKM_Lp_/view" target="_blank" rel="noopener">View original in Google Drive</a></figcaption>
+    <figcaption style="font-size:0.9rem; margin-top:0.5rem; text-align:center;">Test-stand view<br><a href="https://drive.google.com/file/d/18oSbr0j-MN3bMbZoC3Kc5iHFvOKM_Lp_/view" target="_blank" rel="noopener">View original in Google Drive</a></figcaption>
   </figure>
 
   <figure style="margin:0; width:100%;">
@@ -36,7 +36,7 @@ The review called for independent verification of every pressure-channel mapping
       <source src="flow-closeup.mp4" type="video/mp4">
       Your browser does not support embedded video.
     </video>
-    <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem; text-align:center;">Close-up flow view<br><a href="https://drive.google.com/file/d/1QQ0J5O2eU72clUZSWH7inYV9OVvulYjy/view" target="_blank" rel="noopener">View original in Google Drive</a></figcaption>
+    <figcaption style="font-size:0.9rem; margin-top:0.5rem; text-align:center;">Close-up flow view<br><a href="https://drive.google.com/file/d/1QQ0J5O2eU72clUZSWH7inYV9OVvulYjy/view" target="_blank" rel="noopener">View original in Google Drive</a></figcaption>
   </figure>
 </div>
 
@@ -44,5 +44,5 @@ The review called for independent verification of every pressure-channel mapping
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; width:100%; text-align:center;">
   <img loading="lazy" decoding="async" src="team.webp" alt="GAR-E team at the August 2023 cold-flow campaign" style="width:100%; max-width:1000px; height:auto; border-radius:8px; display:block; object-fit:cover;">
-  <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem;">GAR-E team at the August 19th–20th, 2023 cold-flow campaign.</figcaption>
+  <figcaption style="font-size:0.9rem; margin-top:0.5rem;">GAR-E team at the August 19th–20th, 2023 cold-flow campaign.</figcaption>
 </figure>

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Browser regression tests for delayed search, retries and modal focus."""
+"""Browser regression tests for search, skip links and mobile drawer focus."""
 import argparse
 import json
 import shutil
@@ -73,6 +73,45 @@ with sync_playwright() as p:
     page.keyboard.press("Control+k")
     page.locator("[data-mach-search-input]").fill("Sponsors")
     page.wait_for_function('()=>document.querySelector("[data-mach-search-results] a")?.textContent.startsWith("Sponsors")')
+    page.locator("[data-mach-search-results] a").click()
+    page.wait_for_url(args.url + "/sponsors/")
+    page.wait_for_function("document.querySelector('h1#sponsors') && document.activeElement.id === '__skip'")
+    assert page.locator("#mach-search-dialog").is_hidden()
+    assert not page.locator("body.mach-search-open").count()
+    context.close()
+
+    context = browser.new_context(viewport={"width": 390, "height": 844})
+    page = context.new_page()
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.route("**/search.json", lambda route: route.fulfill(json=[
+        {"title": "Team", "location": "team/"}, {"title": "Leads", "location": "team/#leads"}
+    ]))
+    page.goto(args.url + "/", wait_until="domcontentloaded")
+    page.keyboard.press("Tab")
+    page.keyboard.press("Enter")
+    page.wait_for_function("document.activeElement.id === '__skip'")
+    page.keyboard.press("Tab")
+    assert page.locator("[data-hero-motion]").evaluate("e => e === document.activeElement")
+
+    for title, target in [("Team", "__skip"), ("Leads", "leads")]:
+        page.keyboard.press("/")
+        page.locator("[data-mach-search-input]").fill(title)
+        result = page.locator("[data-mach-search-results] a").filter(has_text=title)
+        result.press("Enter")
+        page.wait_for_function("id => document.querySelector('#leads') && document.activeElement.id === id", arg=target)
+        assert page.locator("#mach-search-dialog").is_hidden()
+        assert not page.locator("body.mach-search-open").count()
+
+    toggle = page.locator("[data-mach-drawer-toggle]")
+    page.locator(".md-header .md-logo").focus()
+    page.keyboard.press("Tab")
+    assert page.evaluate("!!document.activeElement.closest('main .md-content')")
+    toggle.press("Enter")
+    assert page.evaluate("!!document.activeElement.closest('.md-nav--primary')")
+    page.keyboard.press("Escape")
+    assert toggle.evaluate("e => e === document.activeElement")
+    assert not errors, errors
     context.close()
     browser.close()
 print(json.dumps({"search": "delayed clearing, new queries, transient retry, close/reopen and focus passed"}))

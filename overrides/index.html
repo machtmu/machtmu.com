@@ -66,7 +66,9 @@
           "url": "https://machtmu.com/",
           "logo": "https://machtmu.com/img/logo1.png",
           "description": {{ page.meta.description | tojson }},
-          "email": "mach@torontomu.com",
+          {% for social in config.extra.social if social.icon == "fontawesome/solid/envelope" %}
+          "email": {{ social.link[7:] | tojson }},
+          {% endfor %}
           "location": {
             "@type": "Place",
             "name": "TMU KNH03 (Dungeon)",
@@ -775,7 +777,7 @@
 {% endblock %}
 
 {% block hero %}
-  <section class="home-hero">
+  <section class="home-hero" id="__skip" tabindex="-1">
     <video class="hero-bg" muted loop playsinline preload="none" aria-hidden="true"
            poster="{{ base_url }}/assets/images/seraphina-august-relight-hero.webp"
            data-light-src="{{ base_url }}/assets/videos/seraphina-august-relight-hero.mp4"
@@ -863,11 +865,17 @@
   </section>
 {% endblock %}
 
-{% block content %}
-
-  <section class="about home-explore">
-    <div class="md-container md-typeset">
-      <p>Explore Seraphina, SPRINT and GAR-E for the hardware, hotfire footage and measured test results. Our <a href="{{ 'timeline/' | url }}">rocket engine testing timeline</a> follows that development, and our <a href="{{ 'resources/' | url }}">Launch Canada reports</a> document the engineering behind it. <a href="{{ 'team/' | url }}">Meet the MACH team</a>.</p>
-    </div>
-  </section>
+{# The first home section above is the skip destination, not this closing paragraph. #}
+{% block container %}
+  <div class="md-content" data-md-component="content">
+    <article class="md-content__inner md-typeset">
+      {% block content %}
+        <section class="about home-explore">
+          <div class="md-container md-typeset">
+            <p>Explore Seraphina, SPRINT and GAR-E for the hardware, hotfire footage and measured test results. Our <a href="{{ 'timeline/' | url }}">rocket engine testing timeline</a> follows that development, and our <a href="{{ 'resources/' | url }}">Launch Canada reports</a> document the engineering behind it. <a href="{{ 'team/' | url }}">Meet the MACH team</a>.</p>
+          </div>
+        </section>
+      {% endblock %}
+    </article>
+  </div>
 {% endblock %}

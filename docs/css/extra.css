@@ -11,12 +11,12 @@ img {
     width: auto; /* Maintains aspect ratio */
 }
 
-/* Names, role summaries and social links share each portrait's bottom overlay. */
+/* Desktop captions share the portrait with social links. */
 .former-members-grid {
     align-items: start;
     display: grid;
     gap: 1rem 0.5rem;
-    grid-template-columns: minmax(0, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .former-member-card {
@@ -85,7 +85,7 @@ img {
     display: block;
     font-size: 0.7rem;
     font-weight: 600;
-    white-space: nowrap;
+    text-wrap: balance;
 }
 
 .former-member-portrait .former-member-initials {
@@ -101,7 +101,7 @@ img {
 }
 
 @media (min-width: 640px) {
-    .former-members-grid { gap: 0.7rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .former-members-grid { gap: 0.7rem; }
 }
 
 @media (min-width: 761px) {
@@ -225,7 +225,7 @@ img {
     display: block;
     line-height: 1.15;
     min-width: 0;
-    white-space: nowrap;
+    text-wrap: balance;
 }
 
 .former-member-card .former-member-avatar {
@@ -259,61 +259,52 @@ img {
 }
 
 @media (max-width: 760px) {
-    .former-members-grid--compact-ready {
-        gap: 0.5rem 0.3rem;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+    /* Keep the image crop square while the caption takes as much room as it needs. */
+    .former-member-card .former-member-portrait {
+        aspect-ratio: auto;
+        background: none;
     }
-    /* Bottom-right controls remain separate from the caption's text column. */
-    .former-members-grid .former-member-card--interactive:has(> .former-member-links) {
-        --former-links-space: 28px;
-    }
-    .former-members-grid .former-member-card--interactive .former-member-links {
-        bottom: 3px;
-        display: flex;
-        flex-direction: column;
+    .former-member-card .former-member-portrait > :is(.former-member-avatar, .former-member-initials, .former-member-avatar-frame) {
+        aspect-ratio: 1;
         height: auto;
-        pointer-events: none;
-        right: 3px;
-        top: auto;
-    }
-    .former-members-grid .former-member-card--interactive .former-member-link {
-        background: transparent;
-        border-radius: 3px;
-        flex: 0 0 24px;
-        height: 24px;
-        isolation: isolate;
-        pointer-events: auto;
+        padding: 0;
         position: relative;
-        width: 24px;
     }
-    .former-members-grid .former-member-card--interactive .former-member-link::before {
-        background: rgb(0 0 0 / 60%);
-        border-radius: 3px;
-        content: '';
-        height: calc(var(--former-icon-size) * 1.4);
-        left: 50%;
-        position: absolute;
-        top: 50%;
-        transform: translate(-50%, -50%);
-        width: calc(var(--former-icon-size) * 1.4);
-        z-index: -1;
+    .former-member-card .former-member-links {
+        bottom: auto;
+        height: 36px;
+        top: calc(100cqw - 40px);
     }
-    .former-members-grid .former-member-card--interactive .former-member-overlay {
-        bottom: 0;
-        gap: 1px;
-        padding: 2px 3px;
-        padding-inline-end: calc(3px + var(--former-links-space, 0px));
+    .md-typeset .former-member-card .former-member-link {
+        background: rgb(0 0 0 / 65%);
+        height: 36px;
+        width: 36px;
     }
-    .former-members-grid .former-member-card--interactive .former-member-overlay::before {
-        inset: -5px 0 0;
+    .former-member-card .former-member-overlay {
+        color: var(--md-default-fg-color);
+        gap: 3px;
+        padding: 8px 0 0;
+        position: relative;
+        text-shadow: none;
     }
-    .former-members-grid .former-member-card--interactive .former-member-name strong {
-        font-size: 11px;
-        line-height: 1.05;
+    .former-member-card .former-member-overlay::before {
+        content: none;
     }
-    .former-members-grid .former-member-card--interactive .former-member-summary {
-        font-size: 9px;
-        line-height: 1.05;
+    .former-member-card .former-member-name {
+        color: inherit;
+    }
+    .former-member-card .former-member-name strong {
+        font-size: 0.7rem;
+        line-height: 1.25;
+    }
+    .former-member-card .former-member-summary {
+        color: var(--mach-caption-color);
+        font-size: 0.65rem;
+        line-height: 1.3;
+    }
+    .former-member-card .former-member-open {
+        /* Center the profile action on the square, clear of the contact links. */
+        height: 100cqw;
     }
 }
 
@@ -1113,13 +1104,24 @@ img {
     width: auto; /* Allow width to adjust to maintain aspect ratio */
 }
 
-/* Image caption styling */
+/* Keep figure labels legible on both paper and slate backgrounds. */
+:root {
+    --mach-caption-color: #595f69;
+}
+
+[data-md-color-scheme="slate"] {
+    --mach-caption-color: #b3bbc6;
+}
+
+.md-typeset :is(figcaption, .image-caption) {
+    color: var(--mach-caption-color);
+}
+
 .image-caption {
     text-align: center;
     font-style: italic;
     margin-top: 8px;
     margin-bottom: 16px;
-    color: #666;
     font-size: 0.9em;
 }
 

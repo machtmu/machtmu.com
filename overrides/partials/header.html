@@ -6,7 +6,7 @@
 {% endif %}
 <header class="{{ class }}" data-md-component="header">
   <div class="md-header__inner md-grid">
-    <button class="md-header__button md-icon mach-drawer-toggle" type="button" aria-label="{{ lang.t('nav') }}" aria-controls="__drawer" aria-expanded="false" data-mach-drawer-toggle>
+    <button class="md-header__button md-icon mach-drawer-toggle" type="button" aria-label="{{ lang.t('nav') }}" aria-controls="mach-navigation" aria-expanded="false" data-mach-drawer-toggle>
       {% set icon = config.theme.icon.menu or "material/menu" %}
       {% include ".icons/" ~ icon ~ ".svg" %}
     </button>

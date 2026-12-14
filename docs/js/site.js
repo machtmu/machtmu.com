@@ -8,55 +8,22 @@
   let lastFocusedElement;
   let formerMemberDialog;
   let formerMemberOpener;
-  let formerCaptionFitFrame;
+  let formerPhotoFrame;
 
-  function fitFormerCaption(portrait) {
+  function sizeFormerPhoto(portrait) {
     // A framed image may be wider than its clipped square. Advertise actual
     // rendered image pixels in both grid/viewer, including after resizing.
     const photo = portrait.querySelector("img");
     if (photo?.srcset) photo.sizes = `${Math.ceil(photo.getBoundingClientRect().width)}px`;
-    portrait.querySelectorAll(".former-member-name strong, .former-member-summary").forEach((line) => {
-      line.style.fontSize = "";
-      const range = document.createRange();
-      const available = line.clientWidth - 0.5;
-      const textWidthOf = () => {
-        range.selectNodeContents(line);
-        return range.getBoundingClientRect().width;
-      };
-      if (line.classList.contains("former-member-summary")) {
-        // Prefer real role words at the existing readable size. Only a modest
-        // 10% fit is allowed before narrow tiles use their compact fallback.
-        // Save the fallback once so font loads/resizes can restore full labels.
-        line.dataset.compactSummary ??= line.textContent;
-        line.dataset.expandedSummary ??= line.dataset.compactSummary
-          .replace(/^T&C Lead\b/, "Telemetry and Control Lead")
-          .replace(/^PM Lead\b/, "Propellant Management Lead")
-          .replace(/^Tech\. Director\b/, "Technical Director");
-        const full = line.dataset.fullSummary || line.dataset.compactSummary;
-        line.textContent = full;
-        if (!portrait.classList.contains("former-member-portrait--detail")) {
-          for (const candidate of new Set([full, line.dataset.expandedSummary, line.dataset.compactSummary])) {
-            line.textContent = candidate;
-            if (textWidthOf() * 0.9 <= available) break;
-          }
-        }
-      }
-      const textWidth = textWidthOf();
-      if (textWidth > available && available > 0) {
-        const base = parseFloat(getComputedStyle(line).fontSize);
-        line.style.fontSize = `${Math.floor(base * available / textWidth * 100) / 100}px`;
-      }
-    });
   }
 
-  function fitFormerCaptions() {
-    cancelAnimationFrame(formerCaptionFitFrame);
-    formerCaptionFitFrame = requestAnimationFrame(() => {
-      document.querySelectorAll(".former-member-portrait").forEach(fitFormerCaption);
+  function sizeFormerPhotos() {
+    cancelAnimationFrame(formerPhotoFrame);
+    formerPhotoFrame = requestAnimationFrame(() => {
+      document.querySelectorAll(".former-member-portrait").forEach(sizeFormerPhoto);
     });
   }
-  window.addEventListener("resize", fitFormerCaptions);
-  document.fonts.ready.then(fitFormerCaptions);
+  window.addEventListener("resize", sizeFormerPhotos);
 
   function prepareFormerMembers() {
     // A single delegated listener/dialog survives Zensical instant navigation.
@@ -72,13 +39,13 @@
       button.type = "button";
       button.className = "former-member-open";
       button.setAttribute("aria-haspopup", "dialog");
-      const fullSummary = card.querySelector(".former-member-summary")?.dataset.fullSummary;
+      const summary = card.querySelector(".former-member-summary");
+      const fullSummary = summary?.dataset.fullSummary;
+      if (fullSummary) summary.textContent = fullSummary;
       button.setAttribute("aria-label", `View ${card.querySelector("strong").textContent}'s profile details${fullSummary ? ': ' + fullSummary : ''}`);
       card.querySelector(".former-member-portrait").append(button);
-      card.classList.add("former-member-card--interactive");
-      card.closest(".former-members-grid").classList.add("former-members-grid--compact-ready");
     });
-    fitFormerCaptions();
+    sizeFormerPhotos();
   }
 
   function openFormerMember(button) {
@@ -103,8 +70,6 @@
     portrait.classList.add("former-member-portrait--detail");
     portrait.querySelector(".former-member-open").remove();
     portrait.querySelector("strong").id = "former-member-dialog-name";
-    const summary = portrait.querySelector(".former-member-summary");
-    if (summary) summary.textContent = summary.dataset.fullSummary;
     const image = portrait.querySelector("img");
     if (image) image.loading = "eager";
     const close = document.createElement("button");
@@ -123,13 +88,67 @@
     formerMemberDialog.showModal();
     // Responsive delivery must describe the expanded photo, not its source
     // thumbnail. The browser still chooses only existing native variants.
-    if (image) image.sizes = `${Math.ceil(image.getBoundingClientRect().width)}px`;
-    fitFormerCaption(portrait);
+    sizeFormerPhoto(portrait);
     document.body.classList.add("former-member-dialog-open");
     close.focus();
   }
 
   const getDialog = () => document.querySelector("[data-mach-search-input]")?.closest("[role='dialog']");
+  let searchDestination;
+
+  function focusSearchDestination() {
+    if (!searchDestination) return;
+    const fragment = searchDestination.hash.slice(1);
+    searchDestination = undefined;
+    const heading = fragment && document.getElementById(decodeURIComponent(fragment));
+    const target = heading || document.getElementById("__skip");
+    if (!target) return;
+    if (!target.hasAttribute("tabindex") && target.tabIndex < 0) target.tabIndex = -1;
+    target.focus({ preventScroll: true });
+  }
+
+  // The theme slides the closed mobile navigation offscreen without removing
+  // it from the Tab order. Desktop reading sidebars must remain keyboard usable.
+  const desktopNavigation = matchMedia("(min-width: 37.5em)");
+  function syncDrawer() {
+    const drawer = document.getElementById("__drawer");
+    const toggle = document.querySelector("[data-mach-drawer-toggle]");
+    const nav = document.querySelector(".md-nav--primary");
+    if (!drawer || !toggle || !nav) return;
+    const mobile = !desktopNavigation.matches;
+    toggle.setAttribute("aria-expanded", String(mobile && drawer.checked));
+    nav.inert = mobile && !drawer.checked;
+  }
+  desktopNavigation.addEventListener("change", syncDrawer);
+
+  // The theme wraps tables after rendering. Only overflowing tables without
+  // their own links need an additional keyboard stop.
+  const tableObserver = new ResizeObserver(entries => {
+    for (const { target } of entries) {
+      const wrapper = target.closest(".md-typeset__scrollwrap");
+      if (!wrapper) continue;
+      if (wrapper.scrollWidth > wrapper.clientWidth) {
+        wrapper.tabIndex = 0;
+      } else {
+        wrapper.removeAttribute("tabindex");
+      }
+    }
+  });
+
+  function prepareTables() {
+    tableObserver.disconnect();
+    document.querySelectorAll(".md-content .md-typeset__scrollwrap").forEach(wrapper => {
+      const table = wrapper.querySelector("table");
+      if (!table || table.querySelector("a[href], button, input, select")) return;
+      const heading = wrapper.previousElementSibling;
+      if (heading?.matches("h2[id], h3[id]")) {
+        wrapper.setAttribute("role", "region");
+        wrapper.setAttribute("aria-labelledby", heading.id);
+      }
+      tableObserver.observe(wrapper);
+      tableObserver.observe(table);
+    });
+  }
 
   function prepareLogos() {
     const scheme = document.body.dataset.mdColorScheme;
@@ -181,10 +200,11 @@
       overlay.removeAttribute("aria-label");
     });
 
-    const drawer = document.getElementById("__drawer");
-    const toggle = document.querySelector("[data-mach-drawer-toggle]");
-    if (drawer && toggle) toggle.setAttribute("aria-expanded", String(drawer.checked));
-
+    syncDrawer();
+    requestAnimationFrame(prepareTables);
+    // Instant navigation replaces the page but keeps the search header.
+    closeSearch(false);
+    focusSearchDestination();
   }
 
   function stripMarkup(value) {
@@ -308,14 +328,25 @@
     runSearch(input?.value || "");
   }
 
-  function closeSearch() {
+  function closeSearch(restoreFocus = true) {
     const dialog = getDialog();
     if (!dialog || dialog.hidden) return;
     searchRevision++;
     dialog.hidden = true;
     document.body.classList.remove("mach-search-open");
-    if (lastFocusedElement instanceof HTMLElement && document.contains(lastFocusedElement)) lastFocusedElement.focus();
+    if (restoreFocus && lastFocusedElement?.isConnected) lastFocusedElement.focus();
+    lastFocusedElement = undefined;
   }
+
+  // Run before the theme pushes the new URL. A result on this very page
+  // only changes the fragment, so it won't trigger a page initialization.
+  document.addEventListener("click", (event) => {
+    const result = event.target.closest("[data-mach-search-results] a");
+    if (!result || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    searchDestination = result;
+    closeSearch(false);
+    if (result.pathname === location.pathname) focusSearchDestination();
+  }, true);
 
   document.addEventListener("click", (event) => {
     const formerMemberButton = event.target.closest(".former-member-open");
@@ -329,7 +360,6 @@
       if (drawer) {
         drawer.checked = !drawer.checked;
         drawer.dispatchEvent(new Event("change", { bubbles: true }));
-        drawerToggle.setAttribute("aria-expanded", String(drawer.checked));
       }
       return;
     }
@@ -338,7 +368,14 @@
   });
 
   document.addEventListener("change", (event) => {
-    if (event.target.id === "__drawer") preparePage();
+    if (event.target.id !== "__drawer") return;
+    syncDrawer();
+    if (event.target.checked && !desktopNavigation.matches) {
+      const nav = document.querySelector(".md-nav--primary");
+      const first = nav?.querySelector('.md-nav[aria-expanded="true"] a.md-nav__link') ||
+        nav?.querySelector("a.md-nav__link");
+      first?.focus({ preventScroll: true });
+    }
   });
 
   document.addEventListener("input", (event) => {

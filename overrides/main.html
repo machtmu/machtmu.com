@@ -57,6 +57,20 @@
   {% endif %}
 {% endblock %}
 
+{# Focus the article directly. The theme's empty anchor triggers link prefetch on focus. #}
+{% block container %}
+  <div class="md-content" data-md-component="content">
+    {% if "navigation.path" in features %}
+      {% include "partials/path.html" %}
+    {% endif %}
+    <article class="md-content__inner md-typeset" id="__skip" tabindex="-1">
+      {% block content %}
+        {% include "partials/content.html" %}
+      {% endblock %}
+    </article>
+  </div>
+{% endblock %}
+
 {% block extrahead %}
   {{ super() }}
   <link rel="preload" href="{{ 'assets/fonts/inter-latin.woff2' | url }}" as="font" type="font/woff2" crossorigin>

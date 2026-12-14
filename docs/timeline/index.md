@@ -37,7 +37,7 @@ Events are ordered newest first. This record separates completed tests, failed a
 
   <li class="gare-timeline__year" id="year-2026"><span>2026 · Seraphina</span></li>
 
-  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="Seraphina">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media gare-timeline__media--bottom" href="/Seraphina/oct-4-hotfire/" aria-label="Open the October 4, 2026 Seraphina relight-test page">
@@ -53,7 +53,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="Seraphina">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media" href="/Seraphina/aug-20-hotfire/" aria-label="Open the August 20, 2026 Seraphina relight-test page">
@@ -70,7 +70,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="Seraphina">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media gare-timeline__media--team" href="/Seraphina/aug-6-hotfire/" aria-label="Open the August 2026 Seraphina hot-fire page">
@@ -87,7 +87,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="Seraphina">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media" href="/timeline/seraphina-coldflow-2026-07-16/" aria-label="Open the July 2026 Seraphina operations rehearsal">
@@ -104,7 +104,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="Seraphina">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media" href="/timeline/seraphina-tank-proof-2026-06-26/" aria-label="Open the June 2026 Seraphina tank proof test">
@@ -121,7 +121,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--left">
+  <li class="gare-timeline__event gare-timeline__event--left" data-projects="Seraphina">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <time datetime="2026-01-31">January 27–31, 2026</time>
@@ -133,7 +133,7 @@ Events are ordered newest first. This record separates completed tests, failed a
 
   <li class="gare-timeline__year" id="year-2025"><span>2025 · Chimera, SABRE and SPRINT</span></li>
 
-  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="SPRINT">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media" href="/SPRINT/dec-15-16-hotfire/" aria-label="Open the December 2025 SPRINT hot-fire page">
@@ -150,7 +150,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="SPRINT">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media gare-timeline__media--full-frame" href="/SPRINT/nov-20-coldflow/" aria-label="Open the November 20 SPRINT cold-flow page">
@@ -167,7 +167,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="SPRINT">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media gare-timeline__media--full-frame" href="/SPRINT/nov-7-coldflow/" aria-label="Open the November 7 SPRINT cold-flow page">
@@ -184,7 +184,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="SPRINT">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media" href="/SPRINT/sept-13-hotfire/" aria-label="Open the September 2025 SPRINT campaign">
@@ -201,7 +201,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="SPRINT">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media gare-timeline__media--team-low" href="/SPRINT/aug-22-hotfire/" aria-label="Open the August 2025 SPRINT hot-fire page">
@@ -218,7 +218,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="SPRINT">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media gare-timeline__media--full-frame" href="/SPRINT/aug-19-coldflow/" aria-label="Open the August 2025 SPRINT cold-flow page">
@@ -235,7 +235,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="SPRINT">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media gare-timeline__media--heads-top" href="/timeline/sprint-tank-pressure-2025-08-02/" aria-label="Open the August 2025 SPRINT pressure-test summary">
@@ -252,7 +252,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="SPRINT">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media" href="/timeline/sprint-qualification-2025-07/" aria-label="Open the SPRINT structural and piston qualification tests">
@@ -269,7 +269,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--left">
+  <li class="gare-timeline__event gare-timeline__event--left" data-projects="SPRINT">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <time datetime="2025-07-24">July 24, 2025</time>
@@ -279,7 +279,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--right">
+  <li class="gare-timeline__event gare-timeline__event--right" data-projects="Chimera|SABRE">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <time datetime="2025-06-24">June 24, 2025</time>
@@ -289,7 +289,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="Chimera">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media" href="/timeline/chimera-coldflows-2025/" aria-label="Open the 2025 Chimera injector cold flows">
@@ -308,7 +308,7 @@ Events are ordered newest first. This record separates completed tests, failed a
 
   <li class="gare-timeline__year" id="year-2024"><span>2024 · New GAR-E and Chimera</span></li>
 
-  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="Chimera">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media" href="/timeline/chimera-ablative-tensile-2024-11-26/" aria-label="Open the November 2024 Chimera ablative tensile screening">
@@ -342,7 +342,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--right">
+  <li class="gare-timeline__event gare-timeline__event--right" data-projects="Chimera">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <time datetime="2024-10-24">October 24, 2024</time>
@@ -352,7 +352,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media" href="/GAR-E/hotfire-2024-09-28/" aria-label="Open the final New GAR-E campaign">
@@ -369,7 +369,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media" href="/GAR-E/hotfire-2024-08-22/" aria-label="Open the August 2024 New GAR-E hot fire">
@@ -386,7 +386,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media" href="/GAR-E/coldflow-2024-07-14/" aria-label="Open the July 2024 New GAR-E cold flow">
@@ -403,7 +403,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media" href="/timeline/hydrostatic-2024-05-18/" aria-label="Open the May 2024 proof tests">
@@ -420,7 +420,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--left">
+  <li class="gare-timeline__event gare-timeline__event--left" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <time datetime="2024-02">Early 2024</time>
@@ -432,7 +432,7 @@ Events are ordered newest first. This record separates completed tests, failed a
 
   <li class="gare-timeline__year" id="year-2023"><span>2023 · Spender and GAR-E testing</span></li>
 
-  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media" href="/GAR-E/hotfire-2023-11-19/" aria-label="Open the November 2023 GAR-E ignition campaign">
@@ -449,7 +449,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media gare-timeline__media--portrait-context" href="/timeline/igniter-2023-11-15/" aria-label="Open the November 2023 GAR-E igniter acceptance tests">
@@ -466,7 +466,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media gare-timeline__media--team-top" href="/GAR-E/hotfire-2023-08-30/" aria-label="Open the Launch Canada 2023 GAR-E attempt">
@@ -483,7 +483,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media" href="/GAR-E/coldflow-2023-08-19/" aria-label="Open the August 2023 GAR-E cold flows">
@@ -500,7 +500,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media" href="/timeline/igniter-2023-07-28/" aria-label="Open the July 2023 igniter failure report">
@@ -517,7 +517,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media" href="/timeline/spender-coldflow-2023-07-22/" aria-label="Open Spender Cold-Flow Campaign 3">
@@ -534,7 +534,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--right">
+  <li class="gare-timeline__event gare-timeline__event--right" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <time datetime="2023-07-07">July 7, 2023</time>
@@ -544,7 +544,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media gare-timeline__media--heads-tall" href="/timeline/spender-coldflow-2023-06-03/" aria-label="Open Spender Cold-Flow Attempt 2">
@@ -561,7 +561,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media gare-timeline__media--flame-top" href="/timeline/component-tests-2023-05/" aria-label="Open the May 2023 component tests">
@@ -578,7 +578,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media gare-timeline__media--portrait-context" href="/timeline/garolite-2023-03-16/" aria-label="Open the March 2023 Garolite tests">
@@ -595,7 +595,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media gare-timeline__media--full-frame" href="/timeline/igniter-2023-03-11/" aria-label="Open the March 2023 igniter campaign">
@@ -612,7 +612,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media" href="/timeline/spender-coldflow-2023-01-21/" aria-label="Open Spender Cold-Flow Attempt 1">
@@ -631,7 +631,7 @@ Events are ordered newest first. This record separates completed tests, failed a
 
   <li class="gare-timeline__year" id="year-2022"><span>2022 · MACH, GAR-E and Spender</span></li>
 
-  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media" href="/timeline/pressure-checkout-2022-12-20/" aria-label="Open the December 2022 pressure-equipment checkout">
@@ -658,7 +658,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media" href="/timeline/igniter-resin-2022-12-15/" aria-label="Open the December 2022 GAR-E igniter-housing material test">
@@ -675,7 +675,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--left">
+  <li class="gare-timeline__event gare-timeline__event--left" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <time datetime="2022-11-25">November 25, 2022 onward</time>
@@ -685,7 +685,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--right">
+  <li class="gare-timeline__event gare-timeline__event--right" data-projects="GAR-E / Spender|Borealis">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <time datetime="2022-11-25">November 19–25, 2022</time>
@@ -695,7 +695,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--left">
+  <li class="gare-timeline__event gare-timeline__event--left" data-projects="Borealis">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <time datetime="2022-11-04">November 4, 2022</time>
@@ -705,7 +705,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--right">
+  <li class="gare-timeline__event gare-timeline__event--right" data-projects="GAR-E / Spender|Borealis">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <time datetime="2022-10-17">October 17, 2022</time>
@@ -725,7 +725,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="Borealis">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media" href="/timeline/valve-control-2022-08-29/" aria-label="Open the August 2022 Borealis valve-control integration test">
@@ -742,7 +742,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--left">
+  <li class="gare-timeline__event gare-timeline__event--left" data-projects="Borealis">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <time datetime="2022-08-06">January 31–August 6, 2022</time>
@@ -771,7 +771,7 @@ Events are ordered newest first. This record separates completed tests, failed a
 
   <li class="gare-timeline__year" id="year-2021"><span>2021 · Borealis development</span></li>
 
-  <li class="gare-timeline__event gare-timeline__event--left">
+  <li class="gare-timeline__event gare-timeline__event--left" data-projects="Borealis">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <time datetime="2021-11-21">November 21, 2021</time>
@@ -798,7 +798,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     </article>
   </li>
 
-  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured">
+  <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="Borealis">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media gare-timeline__media--full-frame" href="/timeline/resin-borealis-plan-2021/" aria-label="Open the 2021 SLA resin engine test-plan summary">
@@ -817,7 +817,7 @@ Events are ordered newest first. This record separates completed tests, failed a
 
   <li class="gare-timeline__year" id="year-2020"><span>2020 · Borealis</span></li>
 
-  <li class="gare-timeline__event gare-timeline__event--right">
+  <li class="gare-timeline__event gare-timeline__event--right" data-projects="Borealis">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <time datetime="2020-09-10">September 10, 2020</time>

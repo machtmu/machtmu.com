@@ -84,8 +84,7 @@ def main():
                 assert names.count('Orion Moore') == 1
                 assert page.locator('.former-member-card--text-only').count() == 0
                 assert page.get_by_role('heading', name='Former Leads', exact=True).count() == 1
-                expected_lines = {name: [summary_text(summaries[name], compact=True)] for name in names}
-                assert cards.locator('small').count() == sum(map(len, expected_lines.values()))
+                assert cards.locator('small').count() == len(names)
                 assert cards.locator('.former-member-initials').count() == 31 - EXPECTED_FORMER_PHOTOS
                 assert cards.locator('img').count() == EXPECTED_FORMER_PHOTOS
                 assert 'Founder' not in cards.locator('small').all_text_contents()
@@ -101,24 +100,7 @@ def main():
                     assert card.get_attribute('href') is None
                     assert card.locator('.former-member-details').count() == 1
                     role = card.locator('small')
-                    expanded = summary_text(summaries[name], compact=True)
-                    for short, full in [('T&C Lead', 'Telemetry and Control Lead'),
-                                        ('PM Lead', 'Propellant Management Lead'),
-                                        ('Tech. Director', 'Technical Director')]:
-                        if expanded.startswith(short):
-                            expanded = full + expanded[len(short):]
-                    assert role.all_text_contents() in (expected_lines[name], [summary_text(summaries[name])], [expanded])
-                    assert role.evaluate('''s=>{
-                      const text=s.textContent, font=s.style.fontSize;
-                      s.style.fontSize='';
-                      const range=document.createRange();let preferred;
-                      for(const candidate of new Set([s.dataset.fullSummary,s.dataset.expandedSummary,s.dataset.compactSummary])){
-                        preferred=candidate;s.textContent=candidate;range.selectNodeContents(s);
-                        if(range.getBoundingClientRect().width*.9<=s.clientWidth-.5)break;
-                      }
-                      s.textContent=text;s.style.fontSize=font;
-                      return text===preferred;
-                    }'''), name
+                    assert role.all_text_contents() == [summary_text(summaries[name])], name
                     expected_links = [(kind, profile_links[name][kind]) for kind in ('website', 'linkedin')
                                       if profile_links[name][kind]]
                     active_card = card
@@ -126,12 +108,11 @@ def main():
                         for link in card.locator('.former-member-link').all():
                             assert link.is_visible()
                             assert link.evaluate('''a=>{
-                              const r=a.getBoundingClientRect(),p=a.closest('.former-member-card').getBoundingClientRect();
-                              return r.width>=24&&r.height>=24&&r.right>=p.right-4&&r.bottom<=p.bottom&&
+                              const r=a.getBoundingClientRect(),p=a.closest('.former-member-card').querySelector('.former-member-portrait > :first-child').getBoundingClientRect();
+                              return r.width>=36&&r.height>=36&&r.right<=p.right&&r.left>=p.left&&r.bottom<=p.bottom&&
                                 document.elementFromPoint(r.x+r.width/2,r.y+r.height/2).closest('a')===a;
                             }'''), name
                             assert link.locator('svg').evaluate('s=>{const r=s.getBoundingClientRect(),w=s.closest(".former-member-card").getBoundingClientRect().width,n=Math.min(16,Math.max(8,w*.09));return Math.abs(r.width-n)<.05&&Math.abs(r.height-n)<.05}')
-                            assert link.evaluate('a=>{const s=getComputedStyle(a,"::before"),w=a.closest(".former-member-card").getBoundingClientRect().width,n=Math.min(16,Math.max(8,w*.09))*1.4;return Math.abs(parseFloat(s.width)-n)<.05&&Math.abs(parseFloat(s.height)-n)<.05}')
                         opener = card.locator('.former-member-open')
                         assert opener.is_visible() and opener.get_attribute('aria-haspopup') == 'dialog'
                         assert card.locator('.former-member-details').is_visible()
@@ -207,7 +188,7 @@ def main():
                 metrics = cards.evaluate_all('''async cards=>Promise.all(cards.map(async c=>{
                   const r=c.getBoundingClientRect(), d=c.querySelector('.former-member-details').getBoundingClientRect();
                   const portrait=c.querySelector('.former-member-portrait');
-                  const a=portrait.getBoundingClientRect();
+                  const a=portrait.firstElementChild.getBoundingClientRect();
                   const strong=c.querySelector('strong').getBoundingClientRect();
                   const name=c.querySelector('.former-member-name');
                   const n=name.getBoundingClientRect();
@@ -226,22 +207,17 @@ def main():
                   return {name:c.querySelector('strong').textContent,compact,portrait:[a.width,a.height],
                     border:parseFloat(style.borderTopWidth),shadow:style.boxShadow,
                     overflow:c.scrollWidth>c.clientWidth+1,
-                    allInfoInside:Math.abs(r.bottom-a.bottom)<1&&(!f||f.bottom<=a.bottom&&a.bottom-f.bottom<=4.1&&f.top>=a.top&&f.left>=d.right)&&o.top>=a.top&&o.bottom<=a.bottom+1&&
-                      roles.every((role,index)=>role.left>=a.left&&role.right<=a.right&&
-                        role.top>=(index?roles[index-1].bottom:n.bottom)-1&&role.bottom<=a.bottom+1),
+                    allInfoInside:(!f||f.bottom<=a.bottom&&a.bottom-f.bottom<=4.1&&f.top>=a.top&&(compact||f.left>=d.right))&&
+                      o.top>=(compact?a.bottom:a.top)-1&&o.bottom<=r.bottom+1&&
+                      roles.every((role,index)=>role.left>=r.left&&role.right<=r.right&&
+                        role.top>=(index?roles[index-1].bottom:n.bottom)-1&&role.bottom<=r.bottom+1),
                     roleFits:[...c.querySelectorAll('small')].every(s=>s.scrollWidth<=s.clientWidth+1),
-                    roleFont:[...c.querySelectorAll('small')].every(s=>parseFloat(getComputedStyle(s).fontSize)>(window.innerWidth<=360?4:5)),
-                    roleMaxFont:Math.max(...[...c.querySelectorAll('small')].map(s=>parseFloat(getComputedStyle(s).fontSize))),
+                    roleFont:parseFloat(getComputedStyle(c.querySelector('small')).fontSize),
                     overlayHeight:o.height,
-                    singleLines:[c.querySelector('strong'),...c.querySelectorAll('small')].every(s=>{
-                      const r=document.createRange();r.selectNodeContents(s);
-                      const t=r.getBoundingClientRect();
-                      return t.left>=a.left&&t.right<=a.right+1&&t.width<=s.clientWidth+1&&s.getBoundingClientRect().height<=parseFloat(getComputedStyle(s).lineHeight)+1;
-                    }),
                     whiteText:[c.querySelector('strong'),...c.querySelectorAll('small')].every(s=>getComputedStyle(s).color==='rgb(255, 255, 255)'&&getComputedStyle(s).opacity==='1'),
                     clearPortrait:(o.top-a.top)/a.height,
-                    nameInside:n.left>=a.left-1&&n.right<=a.right+1&&n.top>=a.top&&n.bottom<=a.bottom+1,
-                    nameFits:name.scrollWidth<=name.clientWidth+1&&strong.bottom<=a.bottom+1,
+                    nameInside:n.left>=r.left-1&&n.right<=r.right+1&&n.top>=o.top&&n.bottom<=r.bottom+1,
+                    nameFits:name.scrollWidth<=name.clientWidth+1&&strong.bottom<=r.bottom+1,
                     nameFont:font,nameHeight:n.height/a.height,
                     imageCovers:!image||(i.left<=a.left+1&&i.top<=a.top+1&&i.right>=a.right-1&&i.bottom>=a.bottom-1),
                     native:image?[Number(image.getAttribute('width'))||bitmap.naturalWidth,Number(image.getAttribute('height'))||bitmap.naturalHeight]:null,
@@ -253,19 +229,14 @@ def main():
                 for m in metrics:
                     assert abs(m['portrait'][0]-m['portrait'][1])<1 and m['portrait'][0]>70, m
                     assert not m['overflow'] and m['allInfoInside'] and m['roleFits'] and m['nameInside'] and m['nameFits'], m
-                    # User explicitly chose tiny single-line labels in the
-                    # three-column phone grid beside real24px link targets.
-                    # Only <=360px compact tiles relax the former5px floor;
-                    # wider cards and the readable expanded viewer stay unchanged.
-                    assert m['nameFont']>(4 if width<=360 else 5) and m['roleFont'] and m['whiteText'] and m['singleLines'], m
-                    if width <= 760:
-                        assert m['nameFont'] <= 11.01 and m['roleMaxFont'] <= 9.01, m
-                        assert m['overlayHeight'] <= 27, m
+                    assert m['nameFont'] >= 14 and m['roleFont'] >= (13 if width <= 760 else 12), m
+                    if width > 760:
+                        assert m['whiteText'], m
                     assert m['clearPortrait']>=.4, m
                     assert m['imageCovers'] and m['squareInitials'] and m['squareRadius']==0, m
                     assert m['border']==0 and m['shadow']=='none', m
                 columns=page.locator('.former-members-grid').evaluate('g=>getComputedStyle(g).gridTemplateColumns.split(" ").length')
-                expected_columns = 4 if width >= 1200 else 3
+                expected_columns = 4 if width >= 1200 else 3 if width > 760 else 2
                 assert columns == expected_columns, [width, columns]
                 assert page.locator('.team-portrait').count() == 6
                 for image in page.locator('.team-portrait img').all():

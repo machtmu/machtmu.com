@@ -37,7 +37,7 @@ The test recorded thrust and pressure data. The only processed plot found in the
 
 <figure style="margin:1rem auto 1.5rem; max-width:720px; text-align:center;">
   <img src="gare-hotfire-2024-09-29-surviving-data.webp" alt="Surviving cropped data plot from the September 29, 2024 GAR-E hot-fire review" loading="lazy" decoding="async" style="display:block; width:100%; height:auto; border-radius:8px; background:#fff;">
-  <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem;">Cropped plot shared during the October 4 post-test review. The raw telemetry file has not been located, so a complete calibrated plot cannot be reproduced.</figcaption>
+  <figcaption style="font-size:0.9rem; margin-top:0.5rem;">Cropped plot shared during the October 4 post-test review. The raw telemetry file has not been located, so a complete calibrated plot cannot be reproduced.</figcaption>
 </figure>
 
 ## Nozzle failure review
@@ -53,28 +53,28 @@ The review also considered the graphite nozzle's unsupported tensile loading. Be
     <a href="https://drive.google.com/file/d/1g2gI_7q6t6NCbkoR9taHEGbFPFZ7KfOv/view" target="_blank" rel="noopener" style="display:block; width:100%; aspect-ratio:4/3; overflow:hidden; border-radius:8px; background:#111;">
       <img src="test-setup.webp" alt="GAR-E test stand setup during the September 2024 campaign" loading="lazy" decoding="async" style="width:100%; height:100%; display:block; object-fit:contain;">
     </a>
-    <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem; text-align:center;">Test stand setup</figcaption>
+    <figcaption style="font-size:0.9rem; margin-top:0.5rem; text-align:center;">Test stand setup</figcaption>
   </figure>
 
   <figure style="margin:0; width:100%;">
     <a href="https://drive.google.com/file/d/1P9YZKVELce7l6HkKTBfkXMyD0YKNpm4q/view" target="_blank" rel="noopener" style="display:block; width:100%; aspect-ratio:4/3; overflow:hidden; border-radius:8px; background:#111;">
       <img src="controls.webp" alt="GAR-E controls and instrumentation during the September 2024 campaign" loading="lazy" decoding="async" style="width:100%; height:100%; display:block; object-fit:contain;">
     </a>
-    <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem; text-align:center;">Controls and instrumentation</figcaption>
+    <figcaption style="font-size:0.9rem; margin-top:0.5rem; text-align:center;">Controls and instrumentation</figcaption>
   </figure>
 
   <figure style="margin:0; width:100%;">
     <a href="https://drive.google.com/file/d/1hNGlA3DMwiSr4T6LqzP1YOVJ0UJCDvyh/view" target="_blank" rel="noopener" style="display:block; width:100%; aspect-ratio:4/3; overflow:hidden; border-radius:8px; background:#111;">
       <img src="test-fire.webp" alt="RNX puck igniter firing during GAR-E preparation on September 28th, 2024" loading="lazy" decoding="async" style="width:100%; height:100%; display:block; object-fit:contain;">
     </a>
-    <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem; text-align:center;">RNX puck igniter test, September 28th</figcaption>
+    <figcaption style="font-size:0.9rem; margin-top:0.5rem; text-align:center;">RNX puck igniter test, September 28th</figcaption>
   </figure>
 
   <figure style="margin:0; width:100%;">
     <a href="https://drive.google.com/file/d/1popNp6ublV6EhHp_qlU8lfbQTN74v3Ul/view" target="_blank" rel="noopener" style="display:block; width:100%; aspect-ratio:4/3; overflow:hidden; border-radius:8px; background:#111;">
       <img src="engine-work.webp" alt="GAR-E engine preparation during the September 2024 campaign" loading="lazy" decoding="async" style="width:100%; height:100%; display:block; object-fit:contain;">
     </a>
-    <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem; text-align:center;">Engine preparation</figcaption>
+    <figcaption style="font-size:0.9rem; margin-top:0.5rem; text-align:center;">Engine preparation</figcaption>
   </figure>
 </div>
 
@@ -84,5 +84,5 @@ The review also considered the graphite nozzle's unsupported tensile loading. Be
   <a href="https://drive.google.com/file/d/1hXNXq7gPc806abhY1mTzlJ7LFzDUH-dA/view" target="_blank" rel="noopener" style="display:block; width:100%; max-width:1000px;">
     <img src="team.webp" alt="GAR-E team working around the test stand during the September 2024 campaign" loading="lazy" decoding="async" style="width:100%; height:auto; border-radius:8px; display:block; object-fit:cover;">
   </a>
-  <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem;">The GAR-E team at work during the September 2024 test campaign.</figcaption>
+  <figcaption style="font-size:0.9rem; margin-top:0.5rem;">The GAR-E team at work during the September 2024 test campaign.</figcaption>
 </figure>

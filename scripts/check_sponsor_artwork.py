@@ -144,6 +144,11 @@ with sync_playwright() as p:
             sif_pixels = np.array(Image.open(io.BytesIO(sif.screenshot())).convert('RGB'))
             sif_ink = sif_pixels.min(axis=2)>245 if theme=='dark' else sif_pixels.max(axis=2)<10
             assert sif_ink.sum()>100, ('SIF lacks contrast', width, theme)
+            synnax = page.get_by_role('link', name='Synnax Labs', exact=True)
+            crop = synnax.locator('.sponsor-logo__crop')
+            pixels = np.array(Image.open(io.BytesIO(crop.screenshot())).convert('RGB'))
+            ink = pixels.min(axis=2)>245 if theme=='dark' else pixels.max(axis=2)<10
+            assert ink.mean() > .05, ('Synnax lacks contrast', width, theme)
             if width == 390:
                 sif.screenshot(path=str(out/f'sif-{theme}.png'))
             for sponsor, brand_colour in brand_colours.items():
@@ -213,4 +218,4 @@ with sync_playwright() as p:
             print(json.dumps({'width':width,'theme':theme,'logos':[{k:logo[k] for k in ('name','quality')} for logo in result]}), flush=True)
             page.close()
     browser.close()
-print('All 25 logos: 3x-or-vector sharpness, tight centered bounds and light/dark rendering passed.')
+print(f'All {len(result)} logos: 3x-or-vector sharpness, tight centered bounds and light/dark rendering passed.')

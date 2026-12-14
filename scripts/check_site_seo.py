@@ -8,6 +8,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1] / "site"
 BASE = "https://machtmu.com/"
+TEAM_EMAIL = "mach@torontomu.ca"
 
 
 class Page(HTMLParser):
@@ -17,12 +18,15 @@ class Page(HTMLParser):
         self.canonicals = []
         self.titles = []
         self.structured = []
+        self.mailto = []
         self.capture = None
         self.buffer = ""
         self.feed(path.read_text())
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == "a" and attrs.get("href", "").startswith("mailto:"):
+            self.mailto.append(attrs["href"])
         if tag == "meta":
             key = attrs.get("name", attrs.get("property"))
             self.meta.setdefault(key, []).append(attrs.get("content", ""))
@@ -50,6 +54,7 @@ def main():
     titles, descriptions = set(), set()
     for route in ("", "team/", "resources/", "SPRINT/", "Seraphina/"):
         page = Page(ROOT / route / "index.html")
+        assert "mailto:" + TEAM_EMAIL in page.mailto, (route, page.mailto)
         assert len(page.titles) == 1, route
         title = page.titles[0]
         assert title not in titles and "MACH" in title, route
@@ -70,6 +75,7 @@ def main():
             assert "Toronto Rocketry" not in org["alternateName"]
             assert not any("Combustion Hub" in name for name in org["alternateName"])
             assert org["description"] == description
+            assert org["email"] == TEAM_EMAIL, org["email"]
             assert org["location"]["address"]["addressLocality"] == "Toronto"
     assert "Sitemap: " + BASE + "sitemap.xml" in (ROOT / "robots.txt").read_text()
     print("SEO checks passed: unique titles/descriptions, social metadata, canonicals, schema and sitemap.")

@@ -22,7 +22,7 @@ Test 2 contains 5,232 telemetry rows over 134.14 seconds and reached approximate
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; justify-content:center; width:100%; text-align:center;">
   <video controls preload="metadata" playsinline src="/SPRINT/nov-20-coldflow/video.mp4" poster="/SPRINT/nov-20-coldflow/test-video-poster.jpg" aria-label="SPRINT cold flow test on November 20th, 2025" style="width:100%; max-width:800px; aspect-ratio:16/9; height:auto; border-radius:8px; display:block; margin:0 auto;"></video>
-  <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem;">November 20th, 2025 cold flow Test 1 video.</figcaption>
+  <figcaption style="font-size:0.9rem; margin-top:0.5rem;">November 20th, 2025 cold flow Test 1 video.</figcaption>
 </figure>
 
 ## Test Data
@@ -35,19 +35,19 @@ Test 2 contains 5,232 telemetry rows over 134.14 seconds and reached approximate
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; justify-content:center; width:100%; text-align:center;">
   <img src="/SPRINT/nov-20-coldflow/sprint-nov20-coldflow-test1.png" alt="Oxidizer fill and tank pressures with unverified recorded propellant-mass change from SPRINT cold flow test 2" loading="lazy" decoding="async" style="width:100%; max-width:1000px; height:auto; border-radius:8px; display:block; margin:0 auto; object-fit:contain;">
-  <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem;">Data from cold flow test 2 on November 20th, 2025.</figcaption>
+  <figcaption style="font-size:0.9rem; margin-top:0.5rem;">Data from cold flow test 2 on November 20th, 2025.</figcaption>
 </figure>
 
 ### Test 3
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; justify-content:center; width:100%; text-align:center;">
   <img src="/SPRINT/nov-20-coldflow/sprint-nov20-coldflow-test2.png" alt="Oxidizer fill and tank pressures with unverified recorded propellant-mass change from SPRINT cold flow test 3" loading="lazy" decoding="async" style="width:100%; max-width:1000px; height:auto; border-radius:8px; display:block; margin:0 auto; object-fit:contain;">
-  <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem;">Data from cold flow test 3 on November 20th, 2025.</figcaption>
+  <figcaption style="font-size:0.9rem; margin-top:0.5rem;">Data from cold flow test 3 on November 20th, 2025.</figcaption>
 </figure>
 
 ## Test Photos
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; justify-content:center; width:100%; text-align:center;">
   <img src="/SPRINT/nov-20-coldflow/sprint-nov20-coldflow-team.webp" alt="Collage of SPRINT hardware, operators and mission control during the November 20th, 2025 cold flow test" loading="lazy" decoding="async" style="width:100%; max-width:800px; height:auto; border-radius:8px; display:block; margin:0 auto; object-fit:cover;">
-  <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem;">Photos from the cold flow test on November 20th, 2025.</figcaption>
+  <figcaption style="font-size:0.9rem; margin-top:0.5rem;">Photos from the cold flow test on November 20th, 2025.</figcaption>
 </figure>

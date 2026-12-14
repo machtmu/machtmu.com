@@ -98,6 +98,18 @@ def check(page, base, width):
         image.scroll_into_view_if_needed()
         image.evaluate('i => i.decode()')
         assert image.evaluate('i => i.complete && i.naturalWidth > 0')
+    if width <= 760:
+        page.evaluate('() => document.fonts.ready')
+        unreadable = page.locator('.former-member-card').evaluate_all('''cards => cards.filter(card => {
+          const name = card.querySelector('strong'), role = card.querySelector('small');
+          const photo = card.querySelector('.former-member-portrait > :first-child').getBoundingClientRect();
+          return Math.abs(photo.height - photo.width) > 1 ||
+            name.getBoundingClientRect().top < photo.bottom - 1 ||
+            parseFloat(getComputedStyle(name).fontSize) < 14 ||
+            parseFloat(getComputedStyle(role).fontSize) < 13 ||
+            [name, role].some(el => el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1);
+        }).map(card => card.querySelector('strong').textContent)''')
+        assert not unreadable, (width, unreadable)
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
     # The same portraits must decode after instant navigation back to Team.
     page.locator('.md-logo').first.click()

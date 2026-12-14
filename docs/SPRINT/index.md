@@ -12,7 +12,7 @@ hide:
 # SPRINT
 
 <div class="hero-section">
-    <video class="hero-gif" autoplay muted loop playsinline preload="metadata" poster="aug-22-hotfire/test-video-poster.jpg" aria-label="SPRINT hot fire on August 22nd, 2025">
+    <video class="hero-gif" controls muted loop playsinline preload="none" poster="aug-22-hotfire/test-video-poster.jpg" aria-label="SPRINT hot fire on August 22nd, 2025">
       <source src="aug-22-hotfire/firing.mp4" type="video/mp4">
     </video>
     <div class="hero-text">

@@ -20,12 +20,12 @@ The September 14 telemetry reached 839.1 N peak thrust and 184.1 psi peak chambe
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; justify-content:center; width:100%; text-align:center;">
   <video controls preload="metadata" playsinline src="/SPRINT/sept-13-hotfire/sept-13-hotfire.mp4" poster="/SPRINT/sept-13-hotfire/sept-13-poster.jpg" aria-label="SPRINT hot-fire attempt on September 13th, 2025" style="width:100%; max-width:800px; aspect-ratio:16/9; height:auto; border-radius:8px; display:block; margin:0 auto;"></video>
-  <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem;">September 13 SPRINT Hotfire 2.</figcaption>
+  <figcaption style="font-size:0.9rem; margin-top:0.5rem;">September 13 SPRINT Hotfire 2.</figcaption>
 </figure>
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; justify-content:center; width:100%; text-align:center;">
   <video controls preload="metadata" playsinline src="/SPRINT/sept-13-hotfire/sept-14-hotfire.mp4" poster="/SPRINT/sept-13-hotfire/sept-14-hotfire-2s.webp" aria-label="SPRINT hot fire on September 14th, 2025" style="width:100%; max-width:800px; aspect-ratio:16/9; height:auto; border-radius:8px; display:block; margin:0 auto;"></video>
-  <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem;">One of the two September 14 firings.</figcaption>
+  <figcaption style="font-size:0.9rem; margin-top:0.5rem;">One of the two September 14 firings.</figcaption>
 </figure>
 
 ## Test Data
@@ -38,12 +38,12 @@ The September 14 telemetry reached 839.1 N peak thrust and 184.1 psi peak chambe
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; justify-content:center; width:100%; text-align:center;">
   <img src="/SPRINT/sept-13-hotfire/sprint-hotfire3-perf.png" alt="SPRINT burn telemetry for September 14th, 2025 with propellant mass normalized to a minimum of zero kilograms" loading="lazy" decoding="async" style="width:100%; max-width:1000px; height:auto; border-radius:8px; display:block; margin:0 auto; object-fit:contain;">
-  <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem;">Unsmoothed telemetry from the final September 14 firing; propellant mass is normalized to a minimum of 0 kg.</figcaption>
+  <figcaption style="font-size:0.9rem; margin-top:0.5rem;">Unsmoothed telemetry from the final September 14 firing; propellant mass is normalized to a minimum of 0 kg.</figcaption>
 </figure>
 
 ## Team Photo
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; justify-content:center; width:100%; text-align:center;">
   <img src="/SPRINT/sept-13-hotfire/sprint-sept-hotfire-team.webp" alt="SPRINT team at the September 13th and 14th, 2025 hot-fire campaign" loading="lazy" decoding="async" style="width:100%; max-width:800px; height:auto; border-radius:8px; display:block; margin:0 auto; object-fit:cover;">
-  <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem;">SPRINT team members at the hot fire test on September 13th and 14th, 2025.</figcaption>
+  <figcaption style="font-size:0.9rem; margin-top:0.5rem;">SPRINT team members at the hot fire test on September 13th and 14th, 2025.</figcaption>
 </figure>

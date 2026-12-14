@@ -130,8 +130,8 @@ MACH is grateful for the support of our sponsors and partners who make our liqui
         </span></span>
     </a>
 
-    <a href="https://www.synnaxlabs.com/" target="_blank" class="sponsor-item">
-        <span class="sponsor-logo"><span class="sponsor-logo__crop" style="--logo-ratio:3.75139665;">
+    <a href="https://www.synnaxlabs.com/" target="_blank" class="sponsor-item logo-synnax">
+        <span class="sponsor-logo"><span class="sponsor-logo__crop" style="--logo-ratio:4.10526316; --logo-width:100.493097%; --logo-top:-9.716599%;">
             <img loading="lazy" decoding="async" src="/sponsors/synnax-white-transparent.png" alt="Synnax Labs">
         </span></span>
     </a>
@@ -299,12 +299,12 @@ MACH is grateful for the support of our sponsors and partners who make our liqui
         filter: url(#sponsor-ibz-clean-edges);
     }
 
-    /* The supplied SIF artwork is white with transparency. */
-    .sponsor-item.logo-sif img {
+    /* Both original wordmarks are white with transparency. */
+    .sponsor-item:is(.logo-sif, .logo-synnax) img {
         filter: brightness(0);
     }
 
-    [data-md-color-scheme="slate"] .sponsor-item.logo-sif img {
+    [data-md-color-scheme="slate"] .sponsor-item:is(.logo-sif, .logo-synnax) img {
         filter: none;
     }
 

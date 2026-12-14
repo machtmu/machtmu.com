@@ -90,7 +90,7 @@ link = "https://www.youtube.com/@machtmu"
 
 [[project.extra.social]]
 icon = "fontawesome/solid/envelope"
-link = "mailto:mach@torontomu.com"
+link = "mailto:mach@torontomu.ca"
 name = "Email MACH"
 
 # -----------------------------------------------------------------------------

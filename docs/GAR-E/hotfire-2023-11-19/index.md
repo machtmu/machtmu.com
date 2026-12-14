@@ -35,7 +35,7 @@ The post-test work called for a chamber and injector geometry review, replacemen
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; width:100%; text-align:center;">
   <video controls preload="metadata" playsinline src="test-video.mp4" poster="test-video-poster.jpg" aria-label="GAR-E hot-fire attempt on November 19th, 2023" style="width:100%; max-width:800px; aspect-ratio:16/9; height:auto; border-radius:8px; display:block;"></video>
-  <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem;">GAR-E hot-fire attempt on November 19th, 2023.</figcaption>
+  <figcaption style="font-size:0.9rem; margin-top:0.5rem;">GAR-E hot-fire attempt on November 19th, 2023.</figcaption>
 </figure>
 
 ## Test Data
@@ -50,7 +50,7 @@ The post-test work called for a chamber and injector geometry review, replacemen
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; width:100%; text-align:center;">
   <img loading="lazy" decoding="async" src="mach-hotfire-2023-11-19-burn-telemetry.png" alt="GAR-E tank pressure, chamber pressure and thrust telemetry from the November 19th, 2023 hot-fire attempt" style="width:100%; max-width:1400px; height:auto; display:block;">
-  <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem;">Raw measurements with consecutive duplicate values removed. Ignition and valve timing are inferred because command-state telemetry was not recorded.</figcaption>
+  <figcaption style="font-size:0.9rem; margin-top:0.5rem;">Raw measurements with consecutive duplicate values removed. Ignition and valve timing are inferred because command-state telemetry was not recorded.</figcaption>
 </figure>
 
 ## Test Stand

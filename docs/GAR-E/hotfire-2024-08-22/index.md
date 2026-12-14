@@ -28,7 +28,7 @@ The force trace therefore cannot establish peak thrust or total impulse for this
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; width:100%; text-align:center;">
   <video controls preload="metadata" playsinline src="gare-hotfire-2024-08-22.mp4" poster="test-video-poster.jpg" aria-label="GAR-E hot fire test on August 22nd, 2024" style="width:100%; max-width:1000px; aspect-ratio:16/9; height:auto; border-radius:8px; display:block;"></video>
-  <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem;">New GAR-E's sustained hot fire at Launch Canada on August 22nd, 2024.</figcaption>
+  <figcaption style="font-size:0.9rem; margin-top:0.5rem;">New GAR-E's sustained hot fire at Launch Canada on August 22nd, 2024.</figcaption>
 </figure>
 
 ## Test Data
@@ -42,14 +42,14 @@ The force trace therefore cannot establish peak thrust or total impulse for this
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; width:100%; text-align:center;">
   <img src="mach-hotfire-2024-08-22-burn-telemetry.png" alt="GAR-E tank pressure, feed pressure and thrust telemetry from the August 22nd, 2024 hot fire" loading="lazy" decoding="async" style="width:100%; max-width:1400px; height:auto; display:block;">
-  <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem;">The chamber-pressure channel was invalid, startup force samples were lost, and command-state telemetry was not recorded. Feed pressures replace chamber pressure, and event timing is inferred. The force trace does not support a peak-thrust value.</figcaption>
+  <figcaption style="font-size:0.9rem; margin-top:0.5rem;">The chamber-pressure channel was invalid, startup force samples were lost, and command-state telemetry was not recorded. Feed pressures replace chamber pressure, and event timing is inferred. The force trace does not support a peak-thrust value.</figcaption>
 </figure>
 
 ## Team Photo
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; width:100%; text-align:center;">
   <img src="team.webp" alt="New GAR-E team at the August 22nd, 2024 hot-fire test" loading="lazy" decoding="async" style="width:100%; max-width:1000px; height:auto; border-radius:8px; display:block; object-fit:cover;">
-  <figcaption style="font-size:0.9rem; color:#888; margin-top:0.5rem;">New GAR-E team at Launch Canada on August 22nd, 2024.</figcaption>
+  <figcaption style="font-size:0.9rem; margin-top:0.5rem;">New GAR-E team at Launch Canada on August 22nd, 2024.</figcaption>
 </figure>
 
 [Read the PDR performance-analysis limitation](/resources/machpdr2025.pdf#page=128){ .md-button }
