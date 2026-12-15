@@ -49,18 +49,22 @@
 }
 
 .md-typeset .project-cards .program-test-grid__media--relight-team img {
-  /* Real sky and grass from the original scan preserve the whole group. */
-  object-position: center 60%;
+  /* Reserve room under the group for the date and title. */
+  object-position: center calc(30% - 2.6rem);
 }
 
-/* On a two-column row the uncropped October still sets the height. */
-@media (width > 42rem) {
-  .md-typeset .project-cards > article:has(> .program-test-grid__media--relight-team) {
-    grid-template-rows: auto;
-  }
+/* Match the adjacent October photo on desktop and shorten this card on phones. */
+.md-typeset .project-cards > article:has(> .program-test-grid__media--relight-team) {
+  grid-template-rows: auto;
+}
 
-  .md-typeset .project-cards > article > .program-test-grid__media--relight-team {
-    min-height: 0;
+.md-typeset .project-cards > article > .program-test-grid__media--relight-team {
+  min-height: 0;
+}
+
+@media (42rem < width <= 60rem) {
+  .md-typeset .project-cards > article:has(> .program-test-grid__media--relight-team) > div {
+    padding: 0.7rem;
   }
 }
 
@@ -150,6 +154,17 @@
 
   .md-typeset .project-cards > article > a {
     min-height: 19rem;
+  }
+
+  .md-typeset .project-cards > article > .program-test-grid__media--relight-team {
+    position: relative;
+    height: auto;
+    min-height: max(10.5rem, 62vw);
+  }
+
+  .md-typeset .project-cards .program-test-grid__media--relight-team img {
+    position: absolute;
+    object-position: center calc(12% - 3rem);
   }
 
   .md-typeset .project-cards > article > div {
