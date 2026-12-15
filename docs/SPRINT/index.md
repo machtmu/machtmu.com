@@ -2,7 +2,7 @@
 title: SPRINT
 seo_title: SPRINT Liquid Rocket Engine and Test Results | MACH TMU
 description: Explore SPRINT, MACH's liquid rocket engine project at Toronto Metropolitan University, including propulsion, avionics, electronics and hotfire test results.
-image: https://machtmu.com/SPRINT/aug-22-hotfire/test-video-poster.jpg
+image: https://machtmu.com/assets/share/sprint.jpg
 hide:
   - toc
   - navigation
@@ -41,7 +41,7 @@ hide:
     </article>
 
     <article class="subsystem-item">
-        <a href="avionics/"><img src="avionics/cad/thumbnail.webp" alt="SPRINT avionics system" loading="lazy" decoding="async"></a>
+        <a href="avionics/" class="project-card-media--full-frame"><img src="avionics/cad/avionics.png" alt="SPRINT avionics system" width="1324" height="1324" loading="lazy" decoding="async"></a>
         <div>
         <h3><a href="avionics/">Avionics</a></h3>
         </div>
@@ -87,7 +87,7 @@ hide:
     </article>
 
     <article class="test-item">
-        <a href="aug-22-hotfire/" style="--mach-card-focal: center bottom"><img src="aug-22-hotfire/test-video-poster.jpg" alt="SPRINT engine firing on August 22, 2025" width="480" height="858" loading="lazy" decoding="async"></a>
+        <a href="aug-22-hotfire/" style="--mach-card-focal: center 70%"><img src="aug-22-hotfire/sprint-hotfire-team.webp" alt="SPRINT team at the August 22nd, 2025 hot fire test" width="1400" height="933" loading="lazy" decoding="async"></a>
         <div>
         <time datetime="2025-08-22">August 22nd, 2025</time>
         <h3><a href="aug-22-hotfire/">Hot Fire Test</a></h3>

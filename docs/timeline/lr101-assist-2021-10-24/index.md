@@ -1,7 +1,7 @@
 ---
 title: Launch Canada LR-101 Firing Support - October 24th, 2021
 description: Ryerson Propulsion Group members assisted Launch Canada during a 35-second LR-101 firing in Welland on October 24th, 2021.
-image: https://machtmu.com/timeline/lr101-assist-2021-10-24/thumbnail.webp
+image: https://machtmu.com/assets/share/lr101-assist-2021-10-24.jpg
 ---
 
 # Launch Canada LR-101 Firing Support - October 24th, 2021

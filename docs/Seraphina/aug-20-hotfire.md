@@ -1,7 +1,7 @@
 ---
 title: Relight Test - August 20th, 2026
 description: Seraphina completed a remotely commanded relight sequence and an additional hotfire on August 20th, 2026. Telemetry is available for the relight sequence; the additional firing is documented by video only.
-image: https://machtmu.com/Seraphina/aug-20-hotfire/seraphina-double-hotfire-poster.webp
+image: https://machtmu.com/assets/share/seraphina-aug-20-hotfire.jpg
 ---
 
 # Seraphina Relight Test - August 20th, 2026
@@ -12,13 +12,13 @@ On August 20, 2026, MACH completed a remotely commanded relight of its liquid-bi
 
 <div class="seraphina-team-gallery seraphina-team-gallery--single">
   <figure>
-    <a class="seraphina-team-photo" href="/Seraphina/aug-20-hotfire/team-photos/team-launch-canada-2026-full.png" target="_blank" rel="noopener" aria-label="Open the original Launch Canada 2026 Seraphina team photo" style="aspect-ratio:1281/850; --photo-width:100%; --photo-left:0%; --photo-top:0%;">
+    <a class="seraphina-team-photo" href="/Seraphina/aug-20-hotfire/team-photos/team-launch-canada-2026-full.png" target="_blank" rel="noopener" aria-label="Open the original Launch Canada 2026 Seraphina team photo">
       <img src="/Seraphina/aug-20-hotfire/seraphina-launch-canada-2026-team.webp" alt="MACH team with Seraphina at Launch Canada 2026" width="1281" height="850" loading="lazy" decoding="async">
     </a>
     <figcaption>Seraphina team at Launch Canada 2026.</figcaption>
   </figure>
   <figure>
-    <a class="seraphina-team-photo" href="/Seraphina/aug-20-hotfire/team-photos/team-at-test-stand-full.jpg" target="_blank" rel="noopener" aria-label="Open the original August relight team photo" style="--photo-width:100%; --photo-left:0%; --photo-top:0%;">
+    <a class="seraphina-team-photo seraphina-team-photo--field" href="/Seraphina/aug-20-hotfire/team-photos/team-at-test-stand-full.jpg" target="_blank" rel="noopener" aria-label="Open the original August relight team photo">
       <img src="/Seraphina/aug-20-hotfire/seraphina-relight-team.webp" alt="Seraphina team beside the test stand at the August Launch Canada relight" width="2515" height="1415" loading="lazy" decoding="async" data-display-original>
     </a>
     <figcaption>Team at the Seraphina test stand.</figcaption>
@@ -84,7 +84,7 @@ A separate Seraphina hotfire was also completed on August 20. No telemetry data 
 
 <div class="seraphina-team-gallery seraphina-team-gallery--single">
   <figure>
-    <a class="seraphina-team-photo" href="/Seraphina/aug-20-hotfire/team-photos/team-celebration-full.jpg" target="_blank" rel="noopener" aria-label="Open the original August relight team celebration photo" style="--photo-width:100%; --photo-left:0%; --photo-top:0%;">
+    <a class="seraphina-team-photo seraphina-team-photo--field" href="/Seraphina/aug-20-hotfire/team-photos/team-celebration-full.jpg" target="_blank" rel="noopener" aria-label="Open the original August relight team celebration photo">
       <img src="/Seraphina/aug-20-hotfire/seraphina-relight-celebration.webp" alt="Seraphina team celebrating the August Launch Canada relight test" width="2767" height="1556" loading="lazy" decoding="async" data-display-original>
     </a>
     <figcaption>Team celebration.</figcaption>

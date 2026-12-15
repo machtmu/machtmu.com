@@ -38,14 +38,14 @@ Seraphina is MACH's project for 2026. It was a complete overhaul of the tank sys
     </div>
   </article>
   <article>
-    <a href="../timeline/seraphina-coldflow-2026-07-16/"><img src="../timeline/seraphina-coldflow-2026-07-16/thumbnail.webp" alt="Seraphina hardware during the July 16 operations rehearsal" loading="lazy" decoding="async"></a>
+    <a href="../timeline/seraphina-coldflow-2026-07-16/" style="--mach-card-focal: 42% center"><img src="../timeline/seraphina-coldflow-2026-07-16/thumbnail.webp" alt="Seraphina hardware during the July 16 operations rehearsal" loading="lazy" decoding="async"></a>
     <div>
       <time datetime="2026-07-16">July 16–29, 2026</time>
       <h2><a href="../timeline/seraphina-coldflow-2026-07-16/">Cold flow and subsystem checks</a></h2>
     </div>
   </article>
   <article>
-    <a class="project-card-media--full-frame" href="../timeline/seraphina-tank-proof-2026-06-26/"><img src="../timeline/seraphina-tank-proof-2026-06-26/thumbnail.webp" alt="Seraphina tank hydrostatic proof-test setup" loading="lazy" decoding="async"></a>
+    <a href="../timeline/seraphina-tank-proof-2026-06-26/" style="--mach-card-focal: center 15%"><img src="../timeline/seraphina-tank-proof-2026-06-26/test-photo.webp" alt="MACH members disassembling the Seraphina tank after its June 26, 2026 proof test" width="1800" height="2400" loading="lazy" decoding="async"></a>
     <div>
       <time datetime="2026-06-26">June 26, 2026</time>
       <h2><a href="../timeline/seraphina-tank-proof-2026-06-26/">Tank proof test</a></h2>

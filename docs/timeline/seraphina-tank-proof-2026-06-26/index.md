@@ -1,7 +1,7 @@
 ---
 title: Seraphina Tank Proof Test - June 26th, 2026
 description: Hydrostatic proof test of the Seraphina tank at 1,350 psi for 18 minutes.
-image: https://machtmu.com/timeline/seraphina-tank-proof-2026-06-26/thumbnail.webp
+image: https://machtmu.com/assets/share/seraphina-tank-proof-2026-06-26.jpg
 ---
 
 # Seraphina Tank Proof Test - June 26th, 2026

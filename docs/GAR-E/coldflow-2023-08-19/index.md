@@ -1,7 +1,7 @@
 ---
 title: Cold Flow Test - August 19th–20th, 2023
 description: GAR-E Cold Flow Test - August 19th–20th, 2023
-image: https://machtmu.com/GAR-E/coldflow-2023-08-19/team.webp
+image: https://machtmu.com/assets/share/gar-e-coldflow-2023-08-19.jpg
 ---
 
 # GAR-E Cold Flow Test - August 19th–20th, 2023
@@ -43,6 +43,6 @@ The review called for independent verification of every pressure-channel mapping
 ## Team Photo
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; width:100%; text-align:center;">
-  <img loading="lazy" decoding="async" src="team.webp" alt="GAR-E team at the August 2023 cold-flow campaign" style="width:100%; max-width:1000px; height:auto; border-radius:8px; display:block; object-fit:cover;">
+  <img class="report-photo" loading="lazy" decoding="async" src="team.webp" alt="GAR-E team at the August 2023 cold-flow campaign">
   <figcaption style="font-size:0.9rem; margin-top:0.5rem;">GAR-E team at the August 19th–20th, 2023 cold-flow campaign.</figcaption>
 </figure>

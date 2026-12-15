@@ -1,7 +1,7 @@
 ---
 title: GAR-E Igniter Acceptance Tests - November 15th–17th, 2023
 description: Two instrumented igniter burns measured the temperature at the igniter and farther along a chamber-length tube before the November GAR-E firing.
-image: https://machtmu.com/timeline/igniter-2023-11-15/thumbnail.webp
+image: https://machtmu.com/assets/share/igniter-2023-11-15.jpg
 ---
 
 # GAR-E Igniter Acceptance Tests - November 15th–17th, 2023
@@ -28,7 +28,7 @@ The temperature records were captured on November 15. Additional test footage wa
 ## Test footage
 
 <figure style="margin:2rem auto; width:100%; max-width:900px; text-align:center;">
-  <video controls preload="metadata" playsinline src="/timeline/igniter-2023-11-15/test-video.mp4" poster="/timeline/igniter-2023-11-15/thumbnail.webp" aria-label="GAR-E igniter test inside the clear chamber fixture" style="display:block; width:100%; aspect-ratio:16/9; object-fit:contain; background:#000; border-radius:8px;"></video>
+  <video class="report-portrait-video" width="360" height="640" controls preload="metadata" playsinline src="/timeline/igniter-2023-11-15/test-video.mp4" poster="/timeline/igniter-2023-11-15/thumbnail.webp" aria-label="GAR-E igniter test inside the clear chamber fixture"></video>
   <figcaption>Igniter firing inside the clear chamber-length fixture on November 17.</figcaption>
 </figure>
 

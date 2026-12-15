@@ -56,7 +56,7 @@ Events are ordered newest first. This record separates completed tests, failed a
   <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="Seraphina">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
-      <a class="gare-timeline__media" href="/Seraphina/aug-20-hotfire/" aria-label="Open the August 20, 2026 Seraphina relight-test page">
+      <a class="gare-timeline__media gare-timeline__media--full-frame" href="/Seraphina/aug-20-hotfire/" aria-label="Open the August 20, 2026 Seraphina relight-test page">
         <img src="/Seraphina/aug-20-hotfire/seraphina-double-hotfire-poster.webp" alt="Seraphina firing during the August 20, 2026 relight test" loading="lazy" decoding="async">
       </a>
       <div class="gare-timeline__caption">
@@ -107,7 +107,7 @@ Events are ordered newest first. This record separates completed tests, failed a
   <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="Seraphina">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
-      <a class="gare-timeline__media" href="/timeline/seraphina-tank-proof-2026-06-26/" aria-label="Open the June 2026 Seraphina tank proof test">
+      <a class="gare-timeline__media gare-timeline__media--full-frame" href="/timeline/seraphina-tank-proof-2026-06-26/" aria-label="Open the June 2026 Seraphina tank proof test">
         <img src="/timeline/seraphina-tank-proof-2026-06-26/thumbnail.webp" alt="Annotated Seraphina tank hydrostatic proof-test setup" loading="lazy" decoding="async">
       </a>
       <div class="gare-timeline__caption">
@@ -136,7 +136,7 @@ Events are ordered newest first. This record separates completed tests, failed a
   <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="SPRINT">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
-      <a class="gare-timeline__media" href="/SPRINT/dec-15-16-hotfire/" aria-label="Open the December 2025 SPRINT hot-fire page">
+      <a class="gare-timeline__media gare-timeline__media--full-frame" href="/SPRINT/dec-15-16-hotfire/" aria-label="Open the December 2025 SPRINT hot-fire page">
         <img src="/SPRINT/dec-15-16-hotfire/thumbnail.webp" alt="SPRINT firing during the December 2025 campaign" loading="lazy" decoding="async">
       </a>
       <div class="gare-timeline__caption">
@@ -238,7 +238,7 @@ Events are ordered newest first. This record separates completed tests, failed a
   <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="SPRINT">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
-      <a class="gare-timeline__media gare-timeline__media--heads-top" href="/timeline/sprint-tank-pressure-2025-08-02/" aria-label="Open the August 2025 SPRINT pressure-test summary">
+      <a class="gare-timeline__media gare-timeline__media--full-frame" href="/timeline/sprint-tank-pressure-2025-08-02/" aria-label="Open the August 2025 SPRINT pressure-test summary">
         <img src="/timeline/sprint-tank-pressure-2025-08-02/thumbnail.webp" alt="MACH members with suspended SPRINT hardware during pressure testing" loading="lazy" decoding="async">
       </a>
       <div class="gare-timeline__caption">
@@ -292,7 +292,7 @@ Events are ordered newest first. This record separates completed tests, failed a
   <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="Chimera">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
-      <a class="gare-timeline__media" href="/timeline/chimera-coldflows-2025/" aria-label="Open the 2025 Chimera injector cold flows">
+      <a class="gare-timeline__media gare-timeline__media--full-frame" href="/timeline/chimera-coldflows-2025/" aria-label="Open the 2025 Chimera injector cold flows">
         <img src="/timeline/chimera-coldflows-2025/thumbnail.webp" alt="Subscale Chimera injector cold flow in May 2025" loading="lazy" decoding="async">
       </a>
       <div class="gare-timeline__caption">
@@ -311,7 +311,7 @@ Events are ordered newest first. This record separates completed tests, failed a
   <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="Chimera">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
-      <a class="gare-timeline__media" href="/timeline/chimera-ablative-tensile-2024-11-26/" aria-label="Open the November 2024 Chimera ablative tensile screening">
+      <a class="gare-timeline__media gare-timeline__media--full-frame" href="/timeline/chimera-ablative-tensile-2024-11-26/" aria-label="Open the November 2024 Chimera ablative tensile screening">
         <img src="/timeline/chimera-ablative-tensile-2024-11-26/thumbnail.webp" alt="Chimera material specimens prepared on November 9, 2024 before tensile screening" loading="lazy" decoding="async">
       </a>
       <div class="gare-timeline__caption">
@@ -355,7 +355,7 @@ Events are ordered newest first. This record separates completed tests, failed a
   <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
-      <a class="gare-timeline__media" href="/GAR-E/hotfire-2024-09-28/" aria-label="Open the final New GAR-E campaign">
+      <a class="gare-timeline__media gare-timeline__media--full-frame" href="/GAR-E/hotfire-2024-09-28/" aria-label="Open the final New GAR-E campaign">
         <img src="/GAR-E/hotfire-2024-09-28/gare-hotfire-2024-09-29-close-poster.webp" alt="New GAR-E firing on September 29, 2024" loading="lazy" decoding="async">
       </a>
       <div class="gare-timeline__caption">
@@ -372,7 +372,7 @@ Events are ordered newest first. This record separates completed tests, failed a
   <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
-      <a class="gare-timeline__media" href="/GAR-E/hotfire-2024-08-22/" aria-label="Open the August 2024 New GAR-E hot fire">
+      <a class="gare-timeline__media gare-timeline__media--full-frame" href="/GAR-E/hotfire-2024-08-22/" aria-label="Open the August 2024 New GAR-E hot fire">
         <img src="/GAR-E/hotfire-2024-08-22/team.webp" alt="MACH with New GAR-E and Spender at Launch Canada 2024" loading="lazy" decoding="async">
       </a>
       <div class="gare-timeline__caption">
@@ -406,7 +406,7 @@ Events are ordered newest first. This record separates completed tests, failed a
   <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
-      <a class="gare-timeline__media" href="/timeline/hydrostatic-2024-05-18/" aria-label="Open the May 2024 proof tests">
+      <a class="gare-timeline__media gare-timeline__media--full-frame" href="/timeline/hydrostatic-2024-05-18/" aria-label="Open the May 2024 proof tests">
         <img src="/timeline/hydrostatic-2024-05-18/thumbnail.webp" alt="Test team with the ethanol tank after proof testing" loading="lazy" decoding="async">
       </a>
       <div class="gare-timeline__caption">
@@ -436,7 +436,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media" href="/GAR-E/hotfire-2023-11-19/" aria-label="Open the November 2023 GAR-E ignition campaign">
-        <img src="/GAR-E/hotfire-2023-11-19/thumbnail.webp" alt="GAR-E ignition during the November 2023 test campaign" loading="lazy" decoding="async">
+        <img src="/GAR-E/hotfire-2023-11-19/test-stand.webp" alt="GAR-E test stand during the November 19th, 2023 campaign" loading="lazy" decoding="async">
       </a>
       <div class="gare-timeline__caption">
         <time datetime="2023-11-19">November 18–19, 2023</time>
@@ -469,7 +469,7 @@ Events are ordered newest first. This record separates completed tests, failed a
   <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
-      <a class="gare-timeline__media gare-timeline__media--team-top" href="/GAR-E/hotfire-2023-08-30/" aria-label="Open the Launch Canada 2023 GAR-E attempt">
+      <a class="gare-timeline__media gare-timeline__media--full-frame" href="/GAR-E/hotfire-2023-08-30/" aria-label="Open the Launch Canada 2023 GAR-E attempt">
         <img src="/GAR-E/hotfire-2023-08-30/team.webp" alt="MACH with GAR-E and Spender at Launch Canada 2023" loading="lazy" decoding="async">
       </a>
       <div class="gare-timeline__caption">
@@ -486,7 +486,7 @@ Events are ordered newest first. This record separates completed tests, failed a
   <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
-      <a class="gare-timeline__media" href="/GAR-E/coldflow-2023-08-19/" aria-label="Open the August 2023 GAR-E cold flows">
+      <a class="gare-timeline__media gare-timeline__media--full-frame" href="/GAR-E/coldflow-2023-08-19/" aria-label="Open the August 2023 GAR-E cold flows">
         <img src="/GAR-E/coldflow-2023-08-19/team.webp" alt="MACH team with Spender during the August 2023 cold flows" loading="lazy" decoding="async">
       </a>
       <div class="gare-timeline__caption">
@@ -520,7 +520,7 @@ Events are ordered newest first. This record separates completed tests, failed a
   <li class="gare-timeline__event gare-timeline__event--left gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
-      <a class="gare-timeline__media" href="/timeline/spender-coldflow-2023-07-22/" aria-label="Open Spender Cold-Flow Campaign 3">
+      <a class="gare-timeline__media gare-timeline__media--full-frame" href="/timeline/spender-coldflow-2023-07-22/" aria-label="Open Spender Cold-Flow Campaign 3">
         <img src="/timeline/spender-coldflow-2023-07-22/thumbnail.webp" alt="MACH team with Spender after the July 2023 campaign" loading="lazy" decoding="async">
       </a>
       <div class="gare-timeline__caption">
@@ -564,7 +564,7 @@ Events are ordered newest first. This record separates completed tests, failed a
   <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
-      <a class="gare-timeline__media gare-timeline__media--flame-top" href="/timeline/component-tests-2023-05/" aria-label="Open the May 2023 component tests">
+      <a class="gare-timeline__media gare-timeline__media--portrait-context" href="/timeline/component-tests-2023-05/" aria-label="Open the May 2023 component tests">
         <img src="/timeline/component-tests-2023-05/thumbnail.webp" alt="Igniter firing during the May 2023 component campaign" loading="lazy" decoding="async">
       </a>
       <div class="gare-timeline__caption">
@@ -599,7 +599,7 @@ Events are ordered newest first. This record separates completed tests, failed a
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
       <a class="gare-timeline__media gare-timeline__media--full-frame" href="/timeline/igniter-2023-03-11/" aria-label="Open the March 2023 igniter campaign">
-        <img src="/timeline/igniter-2023-03-11/thumbnail.webp" alt="Temperature plot from the March 2023 igniter campaign" loading="lazy" decoding="async">
+        <img src="/timeline/igniter-2023-03-11/thumbnail.webp" width="666" height="442" alt="Temperature plot from the March 2023 igniter campaign" loading="lazy" decoding="async">
       </a>
       <div class="gare-timeline__caption">
         <time datetime="2023-03-11">March 11, 2023</time>
@@ -634,7 +634,7 @@ Events are ordered newest first. This record separates completed tests, failed a
   <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
-      <a class="gare-timeline__media" href="/timeline/pressure-checkout-2022-12-20/" aria-label="Open the December 2022 pressure-equipment checkout">
+      <a class="gare-timeline__media gare-timeline__media--full-frame" href="/timeline/pressure-checkout-2022-12-20/" aria-label="Open the December 2022 pressure-equipment checkout">
         <img src="/timeline/pressure-checkout-2022-12-20/thumbnail.webp" alt="Team with the pressure-test equipment in December 2022" loading="lazy" decoding="async">
       </a>
       <div class="gare-timeline__caption">
@@ -661,7 +661,7 @@ Events are ordered newest first. This record separates completed tests, failed a
   <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured" data-projects="GAR-E / Spender">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
-      <a class="gare-timeline__media" href="/timeline/igniter-resin-2022-12-15/" aria-label="Open the December 2022 GAR-E igniter-housing material test">
+      <a class="gare-timeline__media gare-timeline__media--full-frame" href="/timeline/igniter-resin-2022-12-15/" aria-label="Open the December 2022 GAR-E igniter-housing material test">
         <img src="/timeline/igniter-resin-2022-12-15/thumbnail.webp" alt="APCP G-motor grain burning during GAR-E igniter-housing material testing" loading="lazy" decoding="async">
       </a>
       <div class="gare-timeline__caption">
@@ -755,7 +755,7 @@ Events are ordered newest first. This record separates completed tests, failed a
   <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
-      <a class="gare-timeline__media" href="/timeline/igniter-2022-06-24/" aria-label="Open the June 2022 igniter test">
+      <a class="gare-timeline__media gare-timeline__media--portrait-context" href="/timeline/igniter-2022-06-24/" aria-label="Open the June 2022 igniter test">
         <img src="/timeline/igniter-2022-06-24/thumbnail.webp" alt="Igniter instrumentation hardware used in June 2022" loading="lazy" decoding="async">
       </a>
       <div class="gare-timeline__caption">
@@ -784,7 +784,7 @@ Events are ordered newest first. This record separates completed tests, failed a
   <li class="gare-timeline__event gare-timeline__event--right gare-timeline__event--featured">
     <span class="gare-timeline__dot" aria-hidden="true"></span>
     <article class="gare-timeline__card">
-      <a class="gare-timeline__media" href="/timeline/lr101-assist-2021-10-24/" aria-label="Open the October 2021 LR-101 test-assist summary">
+      <a class="gare-timeline__media gare-timeline__media--full-frame" href="/timeline/lr101-assist-2021-10-24/" aria-label="Open the October 2021 LR-101 test-assist summary">
         <img src="/timeline/lr101-assist-2021-10-24/thumbnail.webp" alt="Launch Canada's LR-101 test stand in Welland in October 2021" loading="lazy" decoding="async">
       </a>
       <div class="gare-timeline__caption">

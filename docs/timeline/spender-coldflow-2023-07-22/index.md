@@ -1,7 +1,7 @@
 ---
 title: Spender Cold-Flow Campaign 3 - July 22nd–23rd, 2023
 description: The first successful integrated inert flows through Spender, using water and carbon dioxide.
-image: https://machtmu.com/timeline/spender-coldflow-2023-07-22/thumbnail.webp
+image: https://machtmu.com/assets/share/spender-coldflow-2023-07-22.jpg
 ---
 
 # Spender Cold-Flow Campaign 3 - July 22nd–23rd, 2023

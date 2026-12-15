@@ -106,19 +106,32 @@ with sync_playwright() as p:
                     const tiles=[...grid.children].map(e=>e.getBoundingClientRect());
                     const bounds=grid.getBoundingClientRect();
                     const last=tiles.at(-1);
-                    return {firstHeight:tiles[0].height, gap:tiles[2].y-tiles[0].bottom,
+                    const nextRow=tiles.find(tile=>tile.y>tiles[0].bottom);
+                    return {firstHeight:tiles[0].height, gap:nextRow.y-tiles[0].bottom,
                         lastBalanced:tiles.length%2
                             ? Math.abs(last.x+last.width/2-bounds.x-bounds.width/2)<1
                             : Math.abs(last.y-tiles.at(-2).y)<1};
                 }''')
                 assert spacing['firstHeight'] < 85 and 8 <= spacing['gap'] <= 16 and spacing['lastBalanced'], spacing
-                # Pair the thin wordmarks instead of leaving Stein beside SolidWorks.
-                pair = page.locator('.sponsor-grid').evaluate('''grid=>{
-                    const a=grid.querySelector('[href*="voestalpine"]').getBoundingClientRect();
-                    const b=grid.querySelector('[href*="steinindustries"]').getBoundingClientRect();
-                    return {sameRow:Math.abs(a.y-b.y)<1, leftOfStein:a.right<b.x};
+                # Stack complete pairs on phones. On larger screens, the same
+                # thin wordmarks still share a row in their original order.
+                pairs = page.locator('.sponsor-grid').evaluate('''grid=>{
+                    const bounds=grid.getBoundingClientRect();
+                    return [['americanearthanchors','aquaenvironment'],['voestalpine','steinindustries']]
+                      .map(pair=>pair.map(key=>{
+                        const link=grid.querySelector('[href*="'+key+'"]');
+                        const tile=link.getBoundingClientRect();
+                        const crop=link.querySelector('.sponsor-logo__crop').getBoundingClientRect();
+                        return {x:tile.x, right:tile.right, top:tile.top, bottom:tile.bottom,
+                          fullWidth:Math.abs(tile.width-bounds.width)<1, cropWidth:crop.width};
+                      }));
                 }''')
-                assert pair['sameRow'] and pair['leftOfStein'], pair
+                for a, b in pairs:
+                    if width <= 480:
+                        assert a['fullWidth'] and b['fullWidth'] and 8 <= b['top']-a['bottom'] <= 16, (a,b)
+                        assert min(a['cropWidth'],b['cropWidth']) >= 240, (a,b)
+                    else:
+                        assert abs(a['top']-b['top']) < 1 and a['right'] < b['x'], (a,b)
             for item in page.locator('.sponsor-item').all():
                 item.scroll_into_view_if_needed()
                 item.locator('img:visible').evaluate('(img)=>img.decode()')

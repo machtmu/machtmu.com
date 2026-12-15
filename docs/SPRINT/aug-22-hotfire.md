@@ -1,7 +1,7 @@
 ---
 title: Hot Fire Test - August 22nd, 2025
 description: SPRINT reached ignition and commanded cutoff on August 22nd, 2025 after two failed attempts; a partial fill and unusable telemetry limited the measured result.
-image: https://machtmu.com/SPRINT/aug-22-hotfire/sprint-hotfire-team.webp
+image: https://machtmu.com/assets/share/sprint-aug-22-hotfire.jpg
 ---
 
 # SPRINT Hot Fire Test - August 22nd, 2025
@@ -21,13 +21,13 @@ The August 22 run used a partial propellant fill. The team later attributed the 
 ## Test Video
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; justify-content:center; width:100%; text-align:center;">
-  <video controls preload="metadata" playsinline src="/SPRINT/aug-22-hotfire/firing.mp4" poster="/SPRINT/aug-22-hotfire/test-video-poster.jpg" aria-label="SPRINT hot fire test on August 22nd, 2025" style="width:100%; max-width:800px; aspect-ratio:16/9; height:auto; border-radius:8px; display:block; margin:0 auto;"></video>
+  <video class="report-portrait-video" width="480" height="858" controls preload="metadata" playsinline src="/SPRINT/aug-22-hotfire/firing.mp4" poster="/SPRINT/aug-22-hotfire/test-video-poster.jpg" aria-label="SPRINT hot fire test on August 22nd, 2025"></video>
   <figcaption style="font-size:0.9rem; margin-top:0.5rem;">August 22 firing from ignition through commanded cutoff.</figcaption>
 </figure>
 
 ## Team Photo
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; justify-content:center; width:100%; text-align:center;">
-  <img src="/SPRINT/aug-22-hotfire/sprint-hotfire-team.webp" alt="SPRINT team at the August 22nd, 2025 hot fire test" loading="lazy" decoding="async" style="width:100%; max-width:800px; height:auto; border-radius:8px; display:block; margin:0 auto; object-fit:cover;">
+  <img class="report-photo report-photo--compact" src="/SPRINT/aug-22-hotfire/sprint-hotfire-team.webp" alt="SPRINT team at the August 22nd, 2025 hot fire test" loading="lazy" decoding="async">
   <figcaption style="font-size:0.9rem; margin-top:0.5rem;">SPRINT team members at the hot fire test on August 22nd, 2025.</figcaption>
 </figure>

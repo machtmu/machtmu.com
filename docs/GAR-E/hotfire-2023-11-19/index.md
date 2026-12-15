@@ -1,7 +1,7 @@
 ---
 title: Hot Fire Attempt - November 19th, 2023
 description: The November campaign included an ignition test and one hot-fire attempt.
-image: https://machtmu.com/GAR-E/hotfire-2023-11-19/test-video-poster.jpg
+image: https://machtmu.com/GAR-E/hotfire-2023-11-19/test-stand.webp
 ---
 
 # GAR-E Hot Fire Attempt - November 19th, 2023
@@ -56,5 +56,5 @@ The post-test work called for a chamber and injector geometry review, replacemen
 ## Test Stand
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; width:100%; text-align:center;">
-  <img loading="lazy" decoding="async" src="test-stand.webp" alt="GAR-E test stand during the November 19th, 2023 campaign" style="width:100%; max-width:1000px; height:auto; border-radius:8px; display:block; object-fit:cover;">
+  <img class="report-photo" loading="lazy" decoding="async" src="test-stand.webp" alt="GAR-E test stand during the November 19th, 2023 campaign">
 </figure>

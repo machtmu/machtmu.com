@@ -13,13 +13,13 @@ hide:
 MACH is grateful for the support of our sponsors and partners who make our liquid rocketry research and development possible.
 
 <div class="sponsor-grid">
-    <a href="https://www.americanearthanchors.com/" target="_blank" class="sponsor-item">
+    <a href="https://www.americanearthanchors.com/" target="_blank" class="sponsor-item sponsor-item--wide">
         <span class="sponsor-logo"><span class="sponsor-logo__crop" style="--logo-ratio:6.42147436; --logo-width:103.069628%; --logo-left:-1.597205%; --logo-top:-9.294872%;">
             <img loading="lazy" decoding="async" src="/sponsors/american-earth-anchors-logo.png" alt="American Earth Anchors">
         </span></span>
     </a>
     
-    <a href="https://www.aquaenvironmentinc.com/" target="_blank" class="sponsor-item" aria-label="Aqua Environment">
+    <a href="https://www.aquaenvironmentinc.com/" target="_blank" class="sponsor-item sponsor-item--wide" aria-label="Aqua Environment">
         <span class="sponsor-logo"><span class="sponsor-logo__crop" style="--logo-ratio:7.32075472; --logo-width:100.721649%; --logo-left:0.000000%; --logo-top:-3.773585%;">
             <img loading="lazy" decoding="async" src="/sponsors/aqua-environment-logo.svg" alt="Aqua Environment" class="sponsor-image--light">
             <img loading="lazy" decoding="async" src="/sponsors/aqua-environment-logo-dark-v2.svg" alt="" aria-hidden="true" class="sponsor-image--dark">
@@ -112,13 +112,13 @@ MACH is grateful for the support of our sponsors and partners who make our liqui
         </span></span>
     </a>
     
-    <a href="https://www.voestalpine.com/" target="_blank" class="sponsor-item">
+    <a href="https://www.voestalpine.com/" target="_blank" class="sponsor-item sponsor-item--wide">
         <span class="sponsor-logo"><span class="sponsor-logo__crop" style="--logo-ratio:4.74545455; --logo-width:104.597701%; --logo-left:-1.596424%; --logo-top:-7.575758%;">
             <img loading="lazy" decoding="async" src="/sponsors/voestalpine-logo.png" alt="voestalpine AMNA">
         </span></span>
     </a>
     
-    <a href="https://steinindustries.com/" target="_blank" class="sponsor-item logo-dark-adapt">
+    <a href="https://steinindustries.com/" target="_blank" class="sponsor-item sponsor-item--wide logo-dark-adapt">
         <span class="sponsor-logo"><span class="sponsor-logo__crop" style="--logo-ratio:7.45728643;">
             <img loading="lazy" decoding="async" src="/sponsors/stein-logo-trimmed.png" alt="Stein Industries Inc">
         </span></span>
@@ -357,6 +357,18 @@ MACH is grateful for the support of our sponsors and partners who make our liqui
         .sponsor-logo {
             --logo-max-height: 92px;
             height: auto;
+        }
+    }
+
+    /* Stack both members of each wide pair so the other rows stay balanced.
+       A 244px box keeps the 768px phone raster above 3x, including trim. */
+    @media (max-width: 480px) {
+        .md-typeset .sponsor-grid .sponsor-item--wide:is(:link, :visited) {
+            grid-column: 1 / -1;
+            min-height: 56px;
+        }
+        .sponsor-item--wide .sponsor-logo__crop {
+            --logo-max-width: 244px;
         }
     }
 </style>

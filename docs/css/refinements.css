@@ -237,16 +237,14 @@ dialog.plot-viewer[open] { display: flex; flex-direction: column; gap: 0.65rem; 
 .seraphina-team-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; margin: 1.5rem 0; }
 .seraphina-team-gallery--single { grid-template-columns: minmax(0, 1fr); max-width: 960px; margin: 1.5rem auto; }
 .md-typeset .seraphina-team-gallery figure { margin: 0; min-width: 0; width: 100%; }
-.seraphina-team-photo { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 6px; }
+.seraphina-team-photo { display: block; width: 100%; overflow: hidden; border-radius: 6px; }
+/* Keep full width and headroom, trimming only the foreground grass. */
+.seraphina-team-photo--field { aspect-ratio: 2.05; }
 .md-typeset .seraphina-team-photo img {
-  position: absolute;
   display: block;
-  width: var(--photo-width);
-  max-width: none;
+  width: 100%;
   max-height: none;
   height: auto;
-  left: var(--photo-left);
-  top: var(--photo-top);
   margin: 0;
 }
 .md-typeset .seraphina-team-gallery figcaption { margin: .5rem 0 0; font-size: .75rem; line-height: 1.4; text-align: center; }

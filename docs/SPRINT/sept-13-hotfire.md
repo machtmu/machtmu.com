@@ -44,6 +44,6 @@ The September 14 telemetry reached 839.1 N peak thrust and 184.1 psi peak chambe
 ## Team Photo
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; justify-content:center; width:100%; text-align:center;">
-  <img src="/SPRINT/sept-13-hotfire/sprint-sept-hotfire-team.webp" alt="SPRINT team at the September 13th and 14th, 2025 hot-fire campaign" loading="lazy" decoding="async" style="width:100%; max-width:800px; height:auto; border-radius:8px; display:block; margin:0 auto; object-fit:cover;">
+  <img class="report-photo report-photo--compact" src="/SPRINT/sept-13-hotfire/sprint-sept-hotfire-team.webp" alt="SPRINT team at the September 13th and 14th, 2025 hot-fire campaign" loading="lazy" decoding="async">
   <figcaption style="font-size:0.9rem; margin-top:0.5rem;">SPRINT team members at the hot fire test on September 13th and 14th, 2025.</figcaption>
 </figure>

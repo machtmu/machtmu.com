@@ -1,7 +1,7 @@
 ---
 title: Day-Glo Ethanol Tank and New GAR-E Engine-Case Proof Tests - May 18th, 2024
 description: Hydrostatic proof testing of the Day-Glo ethanol tank and New GAR-E engine case.
-image: https://machtmu.com/timeline/hydrostatic-2024-05-18/thumbnail.webp
+image: https://machtmu.com/assets/share/hydrostatic-2024-05-18.jpg
 ---
 
 # Day-Glo Ethanol Tank and New GAR-E Engine-Case Proof Tests - May 18th, 2024

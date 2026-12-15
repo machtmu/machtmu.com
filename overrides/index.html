@@ -188,7 +188,7 @@
       margin-top: calc(-1 * var(--home-header-offset));
       /* Preserve more of the photograph's native vertical framing as desktop
          width grows, rather than flattening every wide screen into a 650px strip. */
-      min-height: clamp(446px, calc(100vw * 1446 / 2688), 90svh);
+      min-height: max(446px, 45vw, min(calc(100vw * 1446 / 2688), 90svh));
       width: 100%;
       display: flex;
       justify-content: center;
@@ -475,7 +475,7 @@
       display: grid;
       isolation: isolate;
       margin: 0;
-      min-height: clamp(420px, 45vw, 720px);
+      min-height: max(36vw, clamp(420px, 45vw, 720px));
       overflow: hidden;
       position: relative;
       width: 100%;
@@ -493,6 +493,15 @@
       position: absolute;
       width: 100%;
       z-index: -2;
+    }
+
+    /* Protect the tallest heads and the top of the hero on panoramic screens. */
+    @media (min-width: 1600px) {
+      .home-team-intro__photo { object-position: center 25%; }
+    }
+
+    @media (min-width: 769px) and (min-aspect-ratio: 19/10) {
+      .hero-bg { object-position: center 42%; }
     }
 
     .home-team-intro__media {
@@ -590,7 +599,14 @@
       }
     }
 
+    @media (max-width: 380px) {
+      .home-team-intro__content { padding: 1rem; }
+      .home-team-intro h2 { font-size: 1.15rem; }
+      .home-team-intro p { font-size: 0.82rem; line-height: 1.45; }
+    }
+
     .home-hotfire {
+      position: relative;
       background: #111;
       margin: 0;
       width: 100%;
@@ -626,6 +642,15 @@
       text-shadow: 0 1px 8px rgb(0 0 0 / 35%);
       top: 0;
       z-index: 2;
+    }
+
+    @media (max-width: 480px) {
+      .home-hotfire__heading {
+        position: static;
+        font-size: 0.9rem;
+        padding: 0.7rem 1rem;
+      }
+      .home-hotfire__frame::after { display: none; }
     }
 
     .home-hotfire .showcase-video {
@@ -723,15 +748,15 @@
     @media (max-width: 768px) {
       .home-hero {
         --hero-parallax-distance: 18%;
-        min-height: var(--hero-mobile-height, clamp(446px, 56svh, 580px));
+        min-height: var(--hero-mobile-height, clamp(360px, 100vw, clamp(446px, 56svh, 580px)));
       }
 
       .hero-bg {
-        /* Slightly left of the approved right-edge crop to reveal more flame. */
-        object-position: 90% center;
+        /* Keep both the flame and the right side of the stand in view. */
+        object-position: 85% center;
       }
 
-      .home-hero__inner { top: 105px; gap: 8px; }
+      .home-hero__inner { top: min(105px, 22%); gap: 8px; }
       .home-hero__title { width: 308.875px; }
       .home-hero__subtitle { font-size: 16px; }
 
@@ -812,8 +837,8 @@
     </div>
   </section>
   <section class="home-hotfire" aria-labelledby="home-hotfire-title">
+    <h2 class="home-hotfire__heading" id="home-hotfire-title">Latest hotfire: October 4 relight</h2>
     <div class="home-hotfire__frame">
-      <h2 class="home-hotfire__heading" id="home-hotfire-title">Latest hotfire: October 4 relight</h2>
       <video class="showcase-video" controls playsinline preload="none"
              aria-label="Seraphina hotfire and relight on October 4th, 2026, with a pumpkin in the exhaust path"
              data-poster="{{ base_url }}/Seraphina/oct-4-hotfire/seraphina-oct-4-poster.webp">
@@ -839,7 +864,7 @@
   <section class="home-project-strip" aria-label="Projects">
       <div class="home-project-links">
           <a href="{{ 'Seraphina/' | url }}" class="home-project-link">
-            <img src="{{ 'assets/images/seraphina-august-relight-hero.webp' | url }}" alt="" width="2688" height="1446" loading="lazy" decoding="async" data-display-original style="object-position: 100% center">
+            <img src="{{ 'assets/images/seraphina-august-relight-hero.webp' | url }}" alt="" width="2688" height="1446" loading="lazy" decoding="async" data-display-original style="object-position: 90% center">
             <span class="home-project-link__caption">
             <span class="home-project-link__name">Seraphina</span>
             <span class="home-project-link__years">2026</span>

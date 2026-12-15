@@ -4,6 +4,11 @@
 }
 
 .md-typeset .project-cards {
+  /* Size cover panels to at most 4:3 in narrow tracks. A neighbouring
+     whole-frame photograph can then set the row height without a gap. */
+  --panel-width: calc((100cqw - 1rem) / 2);
+  --panel-height: min(20rem, calc(var(--panel-width) * 0.75));
+  container-type: inline-size;
   display: grid;
   gap: 1rem;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -18,7 +23,7 @@
   box-shadow: none;
   display: grid;
   grid-template-areas: "panel";
-  grid-template-rows: minmax(20rem, auto);
+  grid-template-rows: minmax(var(--panel-height), auto);
   isolation: isolate;
   min-width: 0;
   overflow: hidden;
@@ -32,7 +37,7 @@
   grid-area: panel;
   height: 100%;
   inset: 0;
-  min-height: 20rem;
+  min-height: var(--panel-height);
   overflow: hidden;
   position: absolute;
 }
@@ -62,12 +67,6 @@
   min-height: 0;
 }
 
-@media (42rem < width <= 60rem) {
-  .md-typeset .project-cards > article:has(> .program-test-grid__media--relight-team) > div {
-    padding: 0.7rem;
-  }
-}
-
 /* Whole-frame photos size their own panel. A fixed-height contained image left
    a large black strip beneath landscape subjects, especially on phones. Keep
    the title on the actual photograph rather than on that unused letterbox. */
@@ -86,6 +85,14 @@
   height: auto;
   object-fit: contain;
   object-position: center;
+  transform: none;
+}
+
+/* Keep the electrical box and CAD render square and on the same row. */
+.md-typeset .project-cards.subsystem-gallery {
+  --panel-width: calc((100cqw - 2rem) / 3);
+  --panel-height: var(--panel-width);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .md-typeset .project-cards > article::before {
@@ -99,18 +106,21 @@
 }
 
 .md-typeset .project-cards > article > div {
+  /* Scale insets and titles together so the date clears the front row of
+     a group photo even when two narrow panels sit side by side. */
   align-self: end;
   color: #fff;
   grid-area: panel;
-  padding: 1.25rem;
+  padding: clamp(0.6rem, calc(var(--panel-width) * 0.045), 1.25rem);
   pointer-events: none;
+  text-shadow: 0 1px 4px rgb(0 0 0 / 80%);
   z-index: 2;
 }
 
 .md-typeset .project-cards :is(h2, h3) {
   align-self: auto;
   color: #fff;
-  font-size: 1.15rem;
+  font-size: clamp(0.8rem, calc(var(--panel-width) * 0.054), 1.15rem);
   font-weight: 600;
   line-height: 1.25;
   margin: 0;
@@ -145,15 +155,15 @@
 
 @media (max-width: 42rem) {
   .md-typeset .project-cards {
+    --panel-width: 100cqw;
+    --panel-height: min(19rem, 75cqw);
     grid-template-columns: 1fr;
   }
 
-  .md-typeset .project-cards > article {
-    grid-template-rows: minmax(19rem, auto);
-  }
-
-  .md-typeset .project-cards > article > a {
-    min-height: 19rem;
+  .md-typeset .project-cards.subsystem-gallery {
+    --panel-width: 100cqw;
+    --panel-height: 100cqw;
+    grid-template-columns: 1fr;
   }
 
   .md-typeset .project-cards > article > .program-test-grid__media--relight-team {
@@ -165,20 +175,6 @@
   .md-typeset .project-cards .program-test-grid__media--relight-team img {
     position: absolute;
     object-position: center calc(12% - 3rem);
-  }
-
-  .md-typeset .project-cards > article > div {
-    padding: 1rem;
-  }
-
-  .md-typeset .project-cards :is(h2, h3) {
-    font-size: 1rem;
-  }
-
-  .md-typeset .project-cards .program-test-grid__media--team img {
-    /* A wide group cannot be portrait-cropped without losing teammates. */
-    object-fit: contain;
-    object-position: center top;
   }
 }
 

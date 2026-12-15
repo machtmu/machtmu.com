@@ -240,9 +240,9 @@
 }
 
 .former-member-avatar-frame--kai {
-  --avatar-width: 125%;
-  --avatar-center: 40%;
-  --avatar-eye: 30%;
+  --avatar-width: 140%;
+  --avatar-center: 44%;
+  --avatar-eye: 27%;
 }
 
 .former-member-avatar-frame--leandro {
@@ -289,4 +289,65 @@
   --avatar-width: 153.846154%;
   --avatar-center: 55%;
   --avatar-eye: 40.25%;
+}
+
+/* The two poster cells contain only 224–225 square pixels. Leave the entire
+   available face visible above a caption, within the same square footprint. */
+.former-member-portrait:has(.former-member-avatar-frame--orion-poster,
+                            .former-member-avatar-frame--maheer-poster) {
+  background: #161616;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+}
+
+.former-member-portrait :is(.former-member-avatar-frame--orion-poster,
+                            .former-member-avatar-frame--maheer-poster) {
+  aspect-ratio: 1;
+  justify-self: center;
+  position: relative;
+  width: auto;
+}
+
+.former-member-portrait :is(.former-member-avatar-frame--orion-poster,
+                            .former-member-avatar-frame--maheer-poster) + .former-member-overlay {
+  align-content: center;
+  min-height: 52px;
+  position: relative;
+}
+
+.former-member-portrait :is(.former-member-avatar-frame--orion-poster,
+                            .former-member-avatar-frame--maheer-poster) + .former-member-overlay::before {
+  content: none;
+}
+
+.former-member-dialog:has(.former-member-avatar-frame--orion-poster,
+                          .former-member-avatar-frame--maheer-poster) {
+  max-width: 352px;
+}
+
+/* Georgia's original is only 186 × 279. Keep the existing square crop. */
+.former-member-dialog:has(.former-member-avatar[width="186"][height="279"]) {
+  max-width: 280px;
+}
+
+@media (max-width: 760px) {
+  /* Mobile already lays out captions below the photos. */
+  .former-member-card .former-member-portrait:has(.former-member-avatar-frame) {
+    background: none;
+    display: block;
+  }
+  .former-member-card .former-member-portrait > .former-member-avatar-frame {
+    width: 100%;
+  }
+  .former-member-card .former-member-avatar-frame + .former-member-overlay {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 374px) {
+  .former-member-card .former-member-links:has(.former-member-link--website) {
+    justify-content: flex-start;
+    margin-top: 0.25rem;
+    position: static;
+  }
 }

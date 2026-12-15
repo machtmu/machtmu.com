@@ -1,7 +1,7 @@
 ---
 title: Igniter, Pneumatic and Valve Tests - May 14th–22nd, 2023
 description: A component-test campaign that revised the igniter and checked Spender's pneumatics and valves.
-image: https://machtmu.com/timeline/component-tests-2023-05/thumbnail.webp
+image: https://machtmu.com/assets/share/component-tests-2023-05.jpg
 ---
 
 # Igniter, Pneumatic and Valve Tests - May 14th–22nd, 2023

@@ -6,19 +6,21 @@ Power module.
 
 ---
 
-<div class="image-row">
-    <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/machtmu/4in-power/refs/heads/main/images/board.front.png" alt="3D Render">
-    <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/machtmu/4in-power/refs/heads/main/images/board.back.png" alt="3D Render">
-</div>
-<p class="image-caption">3D Render</p>
+<!-- The current exports are blank. Identify each archived figure by its source version. -->
+<figure>
+  <img loading="lazy" decoding="async" src="/SPRINT/avionics/archive/old/PCB-Modules/power/0.0.2/thumbnail.jpg" alt="">
+  <figcaption><a href="/SPRINT/avionics/archive/old/PCB-Modules/power/0.0.2/">Power module version 0.0.2 PCB</a></figcaption>
+</figure>
 
-<p class="image-caption">Schematic</p>
+<figure>
+  <img loading="lazy" decoding="async" src="/SPRINT/avionics/archive/old/PCB-Modules/power/0.0.2/powerdec2.png" alt="">
+  <figcaption>Power module version 0.0.2 PCB layout</figcaption>
+</figure>
 
-<div class="image-row">
-    <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/machtmu/4in-power/refs/heads/main/images/pcbf.svg" alt="Front">
-    <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/machtmu/4in-power/refs/heads/main/images/pcbb.svg" alt="Back">
-</div>
-<p class="image-caption">Footprint</p>
+<figure>
+  <img loading="lazy" decoding="async" src="/SPRINT/avionics/archive/old/PCB-Modules/power/0.0.2/schdec2.png" alt="">
+  <figcaption>Power module version 0.0.2 electrical schematic</figcaption>
+</figure>
 
 <!-- # Components
 

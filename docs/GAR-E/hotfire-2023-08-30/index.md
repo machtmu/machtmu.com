@@ -1,7 +1,7 @@
 ---
 title: Launch Canada Hot-Fire Attempt - August 31st, 2023
 description: GAR-E's Launch Canada 2023 campaign reached an integrated hot-fire attempt, but the propellants did not ignite.
-image: https://machtmu.com/GAR-E/hotfire-2023-08-30/team.webp
+image: https://machtmu.com/assets/share/gar-e-hotfire-2023-08-30.jpg
 ---
 
 # GAR-E Launch Canada Hot-Fire Attempt - August 31st, 2023
@@ -36,6 +36,6 @@ The review required testing the exact assembled igniter configuration, delaying 
 ## Team Photo
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; width:100%; text-align:center;">
-  <img src="team.webp" alt="GAR-E team at Launch Canada in August 2023" loading="lazy" decoding="async" style="width:100%; max-width:1000px; height:auto; border-radius:8px; display:block; object-fit:cover;">
+  <img class="report-photo" src="team.webp" alt="GAR-E team at Launch Canada in August 2023" loading="lazy" decoding="async">
   <figcaption style="font-size:0.9rem; margin-top:0.5rem;">GAR-E team with the test stand at Launch Canada 2023.</figcaption>
 </figure>

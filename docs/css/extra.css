@@ -777,7 +777,9 @@ img {
 .gare-timeline__media {
     background: #111;
     display: block;
-    height: 9rem;
+    /* Size to the card, including the last wide single-column layout. */
+    aspect-ratio: 16 / 9;
+    width: 100%;
     overflow: hidden;
 }
 
@@ -791,20 +793,12 @@ img {
     width: 100%;
 }
 
-.gare-timeline__media--portrait img {
-    object-position: center 58%;
-}
-
 .gare-timeline__media--team img {
     object-position: center 18%;
 }
 
 .gare-timeline__media--team-low img {
     object-position: center 55%;
-}
-
-.gare-timeline__media--team-top img {
-    object-position: center top;
 }
 
 .gare-timeline__card:hover .gare-timeline__media img,
@@ -944,10 +938,6 @@ img {
     .gare-timeline__card:focus-within {
         transform: none;
     }
-
-    .gare-timeline__media {
-        height: clamp(8rem, 45vw, 12rem);
-    }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -956,6 +946,29 @@ img {
     .gare-timeline__link span {
         transition: none;
     }
+}
+
+/* Group photos must not inherit the general 400px image limit. */
+.md-typeset .report-photo {
+    display: block;
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    max-height: none;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+.md-typeset .report-photo--compact { max-width: 800px; }
+
+.md-typeset .report-portrait-video {
+    display: block;
+    width: min(100%, 360px, 44svh);
+    height: auto;
+    margin: 0 auto;
+    background: #000;
+    border-radius: 8px;
+    object-fit: contain;
 }
 
 /* Compact reports linked from the site-wide timeline. */
@@ -980,15 +993,21 @@ img {
     width: 100%;
 }
 
-.md-typeset .timeline-report-grid img {
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
+/* Mixed galleries include graphs, annotations and portrait photographs.
+   Preserve the whole file and keep the caption baselines aligned. */
+.md-typeset .timeline-report-grid figure {
+    width: 100%;
+    min-width: 0;
 }
 
-.md-typeset .timeline-report-grid--plots img {
-    aspect-ratio: 16 / 10;
+.md-typeset .timeline-report-grid img {
+    aspect-ratio: 4 / 3;
+    max-height: none;
+    height: auto;
     object-fit: contain;
 }
+
+.md-typeset .timeline-report-grid--plots img { aspect-ratio: 16 / 10; }
 
 .md-typeset .timeline-report-grid figcaption,
 .md-typeset .timeline-report-hero figcaption {
@@ -1083,6 +1102,11 @@ img {
     .timeline-report-grid,
     .program-test-grid {
         grid-template-columns: 1fr;
+    }
+
+    .md-typeset .timeline-report-grid img {
+        aspect-ratio: auto;
+        max-height: 72svh;
     }
 
     .program-test-grid article > a {
@@ -1324,7 +1348,7 @@ html.js noscript {
 
 /* Preserve technical context instead of treating every event as a panorama. */
 .md-typeset .gare-timeline__media--full-frame {
-  height: auto;
+  aspect-ratio: auto;
 }
 
 .md-typeset .gare-timeline__media--full-frame img {
@@ -1333,8 +1357,9 @@ html.js noscript {
 }
 
 .md-typeset .gare-timeline__media--portrait-context {
+  aspect-ratio: auto;
   background: var(--md-default-bg-color);
-  height: clamp(280px, 38vw, 420px);
+  height: clamp(280px, 70vw, 420px);
 }
 
 .md-typeset .gare-timeline__media--portrait-context img {
@@ -1346,15 +1371,6 @@ html.js noscript {
   transform: none;
 }
 
-.md-typeset .gare-timeline__media--heads-top {
-  aspect-ratio: 16 / 9;
-  height: auto;
-}
-
-.md-typeset .gare-timeline__media--heads-top img {
-  object-position: center top;
-}
-
 .md-typeset .gare-timeline__media--heads-tall {
   aspect-ratio: 4 / 3;
   height: auto;
@@ -1364,15 +1380,11 @@ html.js noscript {
   object-position: center 18%;
 }
 
-.md-typeset .gare-timeline__media--flame-top img {
-  object-position: center 12%;
-}
-
 .md-typeset .gare-timeline__media--bottom img {
   object-position: center bottom;
 }
 
-/* Timeline photos share the project-card treatment; summaries stay readable. */
+/* A separate caption row keeps long dates and titles off faces and figures. */
 .md-typeset .gare-timeline .gare-timeline__card {
   background: none;
   border: 0;
@@ -1386,47 +1398,24 @@ html.js noscript {
 
 .md-typeset .gare-timeline__card:has(.gare-timeline__media) {
   display: grid;
-  grid-template-areas: "media" "body";
+  grid-template-areas: "media" "caption" "body";
   grid-template-columns: minmax(0, 1fr);
 }
 
 .md-typeset .gare-timeline__card > .gare-timeline__media {
   border-radius: 0;
   grid-area: media;
-  isolation: isolate;
-  position: relative;
 }
 
 .md-typeset .gare-timeline__card > .gare-timeline__media img {
   border-radius: 0;
 }
 
-.md-typeset .gare-timeline__media:not(:is(
-  .gare-timeline__media--full-frame,
-  .gare-timeline__media--portrait-context,
-  .gare-timeline__media--heads-top,
-  .gare-timeline__media--heads-tall
-)) {
-  height: clamp(200px, 24vw, 280px);
-}
-
-.md-typeset .gare-timeline__card > .gare-timeline__media::after {
-  background: var(--mach-project-card-gradient);
-  content: "";
-  inset: 0;
-  pointer-events: none;
-  position: absolute;
-  z-index: 1;
-}
-
 .md-typeset .gare-timeline__caption {
-  align-self: end;
+  background: #111;
   color: #fff;
-  grid-area: media;
+  grid-area: caption;
   padding: 0.8rem;
-  pointer-events: none;
-  position: relative;
-  z-index: 2;
 }
 
 .md-typeset .gare-timeline__caption time {
@@ -1451,7 +1440,6 @@ html.js noscript {
   color: #fff !important;
   display: inline-block;
   min-height: 24px;
-  pointer-events: auto;
 }
 
 .md-typeset .gare-timeline__caption h2 a:focus-visible {
@@ -1462,28 +1450,4 @@ html.js noscript {
 .md-typeset .gare-timeline__body {
   grid-area: body;
   padding: 0.6rem 0 0;
-}
-
-/* Technical figures keep their complete, undimmed pixels and labelled axes. */
-.md-typeset .gare-timeline__card:has(:is(
-  .gare-timeline__media--full-frame,
-  .gare-timeline__media--portrait-context
-)) {
-  grid-template-areas: "media" "caption" "body";
-}
-
-.md-typeset :is(
-  .gare-timeline__media--full-frame,
-  .gare-timeline__media--portrait-context
-)::after {
-  display: none;
-}
-
-.md-typeset .gare-timeline__card:has(:is(
-  .gare-timeline__media--full-frame,
-  .gare-timeline__media--portrait-context
-)) > .gare-timeline__caption {
-  align-self: stretch;
-  background: #111;
-  grid-area: caption;
 }

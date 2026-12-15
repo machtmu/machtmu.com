@@ -1,7 +1,7 @@
 ---
 title: SPRINT Electronics
 description: SPRINT Electronics
-image: https://machtmu.com/SPRINT/electronics/enclosure-img-2916.webp
+image: https://machtmu.com/assets/share/sprint-electronics.jpg
 hide:
   - navigation
   - path

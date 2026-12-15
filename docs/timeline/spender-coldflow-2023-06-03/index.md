@@ -1,7 +1,7 @@
 ---
 title: Spender Cold-Flow Attempt 2 - June 3rd–4th, 2023
 description: A rebuilt Spender advanced through leak, pressure and vent checks but did not complete a full cold flow.
-image: https://machtmu.com/timeline/spender-coldflow-2023-06-03/thumbnail.webp
+image: https://machtmu.com/assets/share/spender-coldflow-2023-06-03.jpg
 ---
 
 # Spender Cold-Flow Attempt 2 - June 3rd–4th, 2023

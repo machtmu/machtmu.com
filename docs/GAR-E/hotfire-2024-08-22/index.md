@@ -1,7 +1,7 @@
 ---
 title: New GAR-E Hot Fire Test - August 22nd, 2024
 description: New GAR-E achieved MACH's first sustained in-chamber ethanol and nitrous oxide hot fire at Launch Canada 2024 after three failed ignition attempts.
-image: https://machtmu.com/GAR-E/hotfire-2024-08-22/team.webp
+image: https://machtmu.com/assets/share/gar-e-hotfire-2024-08-22.jpg
 ---
 
 # New GAR-E Hot Fire Test - August 22nd, 2024
@@ -48,7 +48,7 @@ The force trace therefore cannot establish peak thrust or total impulse for this
 ## Team Photo
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; width:100%; text-align:center;">
-  <img src="team.webp" alt="New GAR-E team at the August 22nd, 2024 hot-fire test" loading="lazy" decoding="async" style="width:100%; max-width:1000px; height:auto; border-radius:8px; display:block; object-fit:cover;">
+  <img class="report-photo" src="team.webp" alt="New GAR-E team at the August 22nd, 2024 hot-fire test" loading="lazy" decoding="async">
   <figcaption style="font-size:0.9rem; margin-top:0.5rem;">New GAR-E team at Launch Canada on August 22nd, 2024.</figcaption>
 </figure>
 

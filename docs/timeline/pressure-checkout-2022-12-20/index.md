@@ -1,7 +1,7 @@
 ---
 title: Pressure-Test Equipment Checkout - December 20th, 2022
 description: Checkout of the water pump, regulator, gauge and pressure-transducer setup used for later Spender testing.
-image: https://machtmu.com/timeline/pressure-checkout-2022-12-20/thumbnail.webp
+image: https://machtmu.com/assets/share/pressure-checkout-2022-12-20.jpg
 ---
 
 # Pressure-Test Equipment Checkout - December 20th, 2022

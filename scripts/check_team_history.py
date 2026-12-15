@@ -108,8 +108,11 @@ def main():
                         for link in card.locator('.former-member-link').all():
                             assert link.is_visible()
                             assert link.evaluate('''a=>{
-                              const r=a.getBoundingClientRect(),p=a.closest('.former-member-card').querySelector('.former-member-portrait > :first-child').getBoundingClientRect();
-                              return r.width>=36&&r.height>=36&&r.right<=p.right&&r.left>=p.left&&r.bottom<=p.bottom&&
+                              const card=a.closest('.former-member-card'), r=a.getBoundingClientRect();
+                              const p=card.querySelector('.former-member-portrait > :first-child').getBoundingClientRect();
+                              const below=innerWidth<=374 && card.querySelector('.former-member-link--website');
+                              const safe=below?r.top>=card.querySelector('.former-member-overlay').getBoundingClientRect().bottom:r.bottom<=p.bottom;
+                              return r.width>=36&&r.height>=36&&r.right<=p.right&&r.left>=p.left&&safe&&
                                 document.elementFromPoint(r.x+r.width/2,r.y+r.height/2).closest('a')===a;
                             }'''), name
                             assert link.locator('svg').evaluate('s=>{const r=s.getBoundingClientRect(),w=s.closest(".former-member-card").getBoundingClientRect().width,n=Math.min(16,Math.max(8,w*.09));return Math.abs(r.width-n)<.05&&Math.abs(r.height-n)<.05}')
@@ -128,6 +131,14 @@ def main():
                           const p=o.closest('.former-member-portrait').getBoundingClientRect(),r=o.getBoundingClientRect();
                           return r.top>=p.top&&r.bottom<=p.bottom+1&&o.scrollWidth<=o.clientWidth+1;
                         }''')
+                        if name in ('Orion Moore', 'Maheer K.'):
+                            assert active_card.evaluate('''d=>{
+                              const photo=d.querySelector('.former-member-avatar-frame').getBoundingClientRect();
+                              const label=d.querySelector('.former-member-overlay').getBoundingClientRect();
+                              return d.clientWidth<=352 && photo.width>0 && Math.abs(photo.width-photo.height)<1 && photo.bottom<=label.top+1;
+                            }'''), name
+                        if name == 'Georgia Jovanovic':
+                            assert active_card.evaluate('d=>d.clientWidth<=280')
                     links = active_card.locator('.former-member-link')
                     assert links.count() == len(expected_links)
                     assert active_card.locator('.former-member-links').count() == bool(expected_links)
@@ -196,6 +207,9 @@ def main():
                   const socials=c.querySelector('.former-member-links');
                   const f=socials&&getComputedStyle(socials).display!=='none'?socials.getBoundingClientRect():null;
                   const compact=window.innerWidth<=760;
+                  const poster=portrait.querySelector('.former-member-avatar-frame--orion-poster,.former-member-avatar-frame--maheer-poster');
+                  const linksBelow=window.innerWidth<=374 && c.querySelector('.former-member-link--website');
+                  const linksBottom=compact&&!linksBelow?a.bottom:r.bottom;
                   const roles=[...c.querySelectorAll('small')].map(s=>s.getBoundingClientRect());
                   const image=portrait.querySelector('img'),i=image?.getBoundingClientRect();
                   // naturalWidth on a srcset element is density-corrected.
@@ -207,8 +221,8 @@ def main():
                   return {name:c.querySelector('strong').textContent,compact,portrait:[a.width,a.height],
                     border:parseFloat(style.borderTopWidth),shadow:style.boxShadow,
                     overflow:c.scrollWidth>c.clientWidth+1,
-                    allInfoInside:(!f||f.bottom<=a.bottom&&a.bottom-f.bottom<=4.1&&f.top>=a.top&&(compact||f.left>=d.right))&&
-                      o.top>=(compact?a.bottom:a.top)-1&&o.bottom<=r.bottom+1&&
+                    allInfoInside:(!f||f.bottom<=linksBottom+1&&linksBottom-f.bottom<=4.1&&f.top>=(linksBelow?o.bottom:a.top)-1&&(compact||f.left>=d.right))&&
+                      o.top>=(compact||poster?a.bottom:a.top)-1&&o.bottom<=r.bottom+1&&
                       roles.every((role,index)=>role.left>=r.left&&role.right<=r.right&&
                         role.top>=(index?roles[index-1].bottom:n.bottom)-1&&role.bottom<=r.bottom+1),
                     roleFits:[...c.querySelectorAll('small')].every(s=>s.scrollWidth<=s.clientWidth+1),

@@ -48,6 +48,6 @@ Test 2 contains 5,232 telemetry rows over 134.14 seconds and reached approximate
 ## Test Photos
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; justify-content:center; width:100%; text-align:center;">
-  <img src="/SPRINT/nov-20-coldflow/sprint-nov20-coldflow-team.webp" alt="Collage of SPRINT hardware, operators and mission control during the November 20th, 2025 cold flow test" loading="lazy" decoding="async" style="width:100%; max-width:800px; height:auto; border-radius:8px; display:block; margin:0 auto; object-fit:cover;">
+  <img class="report-photo report-photo--compact" src="/SPRINT/nov-20-coldflow/sprint-nov20-coldflow-team.webp" alt="Collage of SPRINT hardware, operators and mission control during the November 20th, 2025 cold flow test" loading="lazy" decoding="async">
   <figcaption style="font-size:0.9rem; margin-top:0.5rem;">Photos from the cold flow test on November 20th, 2025.</figcaption>
 </figure>

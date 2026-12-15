@@ -1,7 +1,7 @@
 ---
 title: SPRINT Suspended-Hardware Pressure Test - August 2nd, 2025
 description: A reported successful pressure test of suspended SPRINT hardware on August 2nd, 2025.
-image: https://machtmu.com/timeline/sprint-tank-pressure-2025-08-02/thumbnail.webp
+image: https://machtmu.com/assets/share/sprint-tank-pressure-2025-08-02.jpg
 ---
 
 # SPRINT Suspended-Hardware Pressure Test - August 2nd, 2025

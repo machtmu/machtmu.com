@@ -1,7 +1,7 @@
 ---
 title: SPRINT Propulsion
 description: Our system employs both high- and low-pressure nitrogen regulators. One for pneumatics and one for purge.
-image: https://machtmu.com/SPRINT/propulsion/overview.webp
+image: https://machtmu.com/assets/share/sprint-propulsion.jpg
 hide:
   - navigation
   - toc

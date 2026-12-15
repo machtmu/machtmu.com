@@ -16,9 +16,10 @@ The antenna module is responsible for transmitting data to the ground. It utiliz
 <p class="image-caption">Schematic</p>
 
 
+<!-- Pin the export because each viewBox follows its artwork bounds plus four units of padding. -->
 <div class="image-row">
-    <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/machtmu/4in-antenna/refs/heads/main/images/pcbf.svg" alt="Front">
-    <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/machtmu/4in-antenna/refs/heads/main/images/pcbb.svg" alt="Back">
+    <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/machtmu/4in-antenna/f066b08739a8f6a1c52b31a7c797f63c67cd3e97/images/pcbf.svg#svgView(viewBox(5.36,12.19,92.10,69.73))" alt="Front">
+    <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/machtmu/4in-antenna/f066b08739a8f6a1c52b31a7c797f63c67cd3e97/images/pcbb.svg#svgView(viewBox(82.14,12.19,92.10,69.73))" alt="Back">
 </div>
 <p class="image-caption">Footprint</p>
 

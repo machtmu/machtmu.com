@@ -1,7 +1,7 @@
 ---
 title: Garolite Ablative Tests - March 16th, 2023
 description: Burn testing of G10/FR-4 samples for the GAR-E ablative chamber.
-image: https://machtmu.com/timeline/garolite-2023-03-16/thumbnail.webp
+image: https://machtmu.com/assets/share/garolite-2023-03-16.jpg
 ---
 
 # Garolite Ablative Tests - March 16th, 2023

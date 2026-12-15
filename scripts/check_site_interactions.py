@@ -129,7 +129,7 @@ with sync_playwright() as p:
     assert framing['transform']=='none', framing
     assert page.locator('.hero-bg').evaluate('(v)=>getComputedStyle(v).filter')=='saturate(1.06)'
     if width<=768:
-     assert framing['position']=='90% 50%', framing
+     assert framing['position']=='85% 50%', framing
     else:
      assert framing['position']=='50% 50%', framing
     assert page.locator('.home-hero__subtitle').inner_text()=='TMU Liquid Rocketry'
@@ -237,7 +237,7 @@ with sync_playwright() as p:
      box=photo.bounding_box()
      frame=photo.locator('.seraphina-team-photo').bounding_box()
      assert abs(box['width']-frame['width'])<1, (box,frame)
-     ratio=1281/850 if photo.locator('img').get_attribute('alt')=='MACH team with Seraphina at Launch Canada 2026' else 16/9
+     ratio=1281/850 if photo.locator('img').get_attribute('alt')=='MACH team with Seraphina at Launch Canada 2026' else 2.05
      assert abs(frame['width']/frame['height']-ratio)<.01, frame
      if width<=760:
       assert abs(box['width']-gallery['width'])<1, (box,gallery)
@@ -307,8 +307,8 @@ with sync_playwright() as p:
     assert page.locator('.gare-timeline__link').count()==0
     assert page.locator('.gare-timeline__card').evaluate_all('(els)=>els.every(e=>{const s=getComputedStyle(e);return s.borderTopWidth==="0px"&&s.boxShadow==="none"&&s.backgroundColor==="rgba(0, 0, 0, 0)"})')
     assert page.locator('.gare-timeline__caption').evaluate_all('(els)=>els.every(e=>getComputedStyle(e).color==="rgb(255, 255, 255)")')
-    assert page.locator('.gare-timeline__media--full-frame, .gare-timeline__media--portrait-context').count()==7
-    assert page.locator('.gare-timeline__media--full-frame, .gare-timeline__media--portrait-context').evaluate_all('(els)=>els.every(e=>getComputedStyle(e,"::after").display==="none"&&getComputedStyle(e.parentElement.querySelector(".gare-timeline__caption")).gridRowStart==="caption")')
+    assert page.locator('.gare-timeline__media--full-frame, .gare-timeline__media--portrait-context').count()==24
+    assert page.locator('.gare-timeline__caption').evaluate_all('els=>els.every(e=>getComputedStyle(e).gridRowStart==="caption")')
     jumps=page.locator('.timeline-years a:visible')
     events=page.locator('.gare-timeline__event:visible')
     year=page.locator('[data-filter="year"]')
@@ -385,6 +385,34 @@ with sync_playwright() as p:
   if width==390:
    page.locator('[data-mach-drawer-toggle]').click();page.keyboard.press('Escape');assert not page.locator('#__drawer').is_checked()
   ctx.close()
+ # Desktop report photos and mixed chart galleries must retain every edge.
+ ctx=b.new_context(viewport={'width':1440,'height':900},reduced_motion='reduce')
+ page=ctx.new_page()
+ for path in ['/Seraphina/aug-6-hotfire/', '/GAR-E/hotfire-2023-08-30/', '/GAR-E/hotfire-2024-09-28/',
+              '/timeline/igniter-2022-06-24/', '/timeline/chimera-ablative-tensile-2024-11-26/',
+              '/timeline/seraphina-tank-proof-2026-06-26/', '/timeline/spender-coldflow-2023-06-03/']:
+  page.goto(base+path,wait_until='domcontentloaded')
+  images=page.locator('.report-photo, .timeline-report-grid img')
+  assert images.count(),path
+  for image in images.all():
+   image.evaluate('async i=>{i.loading="eager";await i.decode()}')
+   assert image.evaluate('''i=>{
+    const {width,height}=i.getBoundingClientRect();
+    return width>0 && height>0 && (getComputedStyle(i).objectFit==="contain" ||
+        Math.abs(width*i.naturalHeight/i.naturalWidth-height)<2);
+   }'''),path
+ page.goto(base+'/timeline/',wait_until='domcontentloaded')
+ page.locator('.gare-timeline__media img').evaluate_all('els=>Promise.all(els.map(i=>{i.loading="eager";return i.decode()}))')
+ for width in (320,390,800,801,1440):
+  page.set_viewport_size({'width':width,'height':900})
+  assert page.locator('.gare-timeline__media').evaluate_all('''els=>els.every(e=>{
+   const r=e.getBoundingClientRect(),c=e.parentElement.querySelector('.gare-timeline__caption').getBoundingClientRect();
+   return r.height>0 && r.bottom<=c.top+1;
+  })'''),width
+  assert page.locator('.gare-timeline__media--full-frame img, .gare-timeline__media--portrait-context img').evaluate_all('els=>els.every(i=>getComputedStyle(i).objectFit==="contain")'),width
+  assert page.locator('.gare-timeline__media').evaluate_all('els=>els.every(e=>e.offsetWidth<=e.offsetHeight*2.15+1 || e.matches(".gare-timeline__media--portrait-context"))'),width
+ ctx.close()
+ print('Report images, gallery charts and timeline crops passed',flush=True)
  # Check both sides of the content-fit breakpoint, including the range where
  # the native theme previously hid the tabs and moved primary navigation offscreen.
  ctx=b.new_context(viewport={'width':900,'height':900},reduced_motion='reduce')
@@ -456,18 +484,20 @@ with sync_playwright() as p:
   assert abs(crop['x']+crop['width']/2-panel['x']-panel['width']/2)<1,(width,height,crop,panel)
   print(f'Full-width telemetry and viewport-height limit passed: {width}x{height}',flush=True)
   ctx.close()
- # Desktop hero grows with the original image's aspect ratio; mobile keeps
- # its approved height and right-biased framing rather than inheriting this.
- for width,height in [(1280,800),(1440,900),(1920,1080),(2560,1080),(390,844),(320,844)]:
+ # Maintain a wide enough field on phones and protect headroom on panoramic screens.
+ for width,height in [(1280,800),(1440,900),(1920,1080),(2560,1080),(3440,1440),(390,844),(320,844)]:
   ctx=b.new_context(viewport={'width':width,'height':height},reduced_motion='reduce')
   page=ctx.new_page();page.goto(base,wait_until='domcontentloaded')
   box=page.locator('.home-hero').bounding_box()
-  expected=max(446,min(height*.56,580)) if width<=768 else max(446,min(width*1446/2688,height*.9))
+  expected=max(360,min(width,max(446,min(height*.56,580)))) if width<=768 else max(446,width*.45,min(width*1446/2688,height*.9))
   assert abs(box['height']-expected)<1,(width,height,box,expected)
   intro_box=page.locator('.home-team-intro').bounding_box()
   assert abs(intro_box['y']-box['y']-box['height'])<1,(width,height)
   assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(width,height)
-  assert page.locator('.hero-bg').evaluate('v=>getComputedStyle(v).objectPosition')==('90% 50%' if width<=768 else '50% 50%')
+  assert page.locator('.hero-bg').evaluate('v=>getComputedStyle(v).objectPosition')==('85% 50%' if width<=768 else '50% 42%' if width/height>=1.9 else '50% 50%')
+  if width>=1600:
+   assert intro_box['height']>=.36*intro_box['width']-1,intro_box
+   assert page.locator('.home-team-intro__photo').evaluate('i=>getComputedStyle(i).objectPosition')=='50% 25%'
   print(f'Hero height and section adjacency passed: {width}x{height}, {box["height"]:.1f}px',flush=True)
   ctx.close()
  # Browser toolbar height changes must not recrop a touch hero mid-swipe.

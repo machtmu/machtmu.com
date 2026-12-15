@@ -82,7 +82,7 @@ The review also considered the graphite nozzle's unsupported tensile loading. Be
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; width:100%; text-align:center;">
   <a href="https://drive.google.com/file/d/1hXNXq7gPc806abhY1mTzlJ7LFzDUH-dA/view" target="_blank" rel="noopener" style="display:block; width:100%; max-width:1000px;">
-    <img src="team.webp" alt="GAR-E team working around the test stand during the September 2024 campaign" loading="lazy" decoding="async" style="width:100%; height:auto; border-radius:8px; display:block; object-fit:cover;">
+    <img class="report-photo" src="team.webp" alt="GAR-E team working around the test stand during the September 2024 campaign" loading="lazy" decoding="async">
   </a>
   <figcaption style="font-size:0.9rem; margin-top:0.5rem;">The GAR-E team at work during the September 2024 test campaign.</figcaption>
 </figure>

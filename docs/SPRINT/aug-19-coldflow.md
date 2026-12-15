@@ -1,7 +1,7 @@
 ---
 title: Cold Flow Test - August 9th, 2025
 description: SPRINT passed its GSE and full-system leak checks, then flowed carbon dioxide and distilled water on August 9th, 2025; an igniter integration failure blocked the planned hot fire.
-image: https://machtmu.com/SPRINT/aug-19-coldflow/sprint-coldflow-team.webp
+image: https://machtmu.com/assets/share/sprint-aug-19-coldflow.jpg
 ---
 
 # SPRINT Cold Flow Test - August 9th, 2025
@@ -24,6 +24,6 @@ The igniter did not integrate successfully, so the campaign stopped before the p
 ## Team Photo
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; justify-content:center; width:100%; text-align:center;">
-  <img src="/SPRINT/aug-19-coldflow/sprint-coldflow-team.webp" alt="SPRINT team at the August 9th, 2025 cold flow test" loading="lazy" decoding="async" style="width:100%; max-width:800px; height:auto; border-radius:8px; display:block; margin:0 auto; object-fit:cover;">
+  <img class="report-photo report-photo--compact" src="/SPRINT/aug-19-coldflow/sprint-coldflow-team.webp" alt="SPRINT team at the August 9th, 2025 cold flow test" loading="lazy" decoding="async">
   <figcaption style="font-size:0.9rem; margin-top:0.5rem;">SPRINT team members at the cold flow test on August 9th, 2025.</figcaption>
 </figure>

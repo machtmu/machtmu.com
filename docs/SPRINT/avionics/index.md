@@ -1,7 +1,7 @@
 ---
 title: SPRINT Avionics
 description: The Avionics team brings rockets to life with custom PCBs and flight weight electronics.
-image: https://machtmu.com/SPRINT/avionics/cad/thumbnail.webp
+image: https://machtmu.com/assets/share/sprint-avionics.jpg
 hide:
   - path
   - footer
@@ -11,62 +11,72 @@ hide:
 # SPRINT Avionics
 
 <style>
-/* Disable background highlight on hover */
-table tr:hover, table td:hover {
-  background-color: transparent !important;
+.avionics-modules {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: clamp(8rem, 18vw, 12rem);
+  gap: 1rem;
+  margin-block: 1.5rem;
 }
 
-/* Prevent text selection when hovering */
-table, table * {
-  user-select: none;
+.avionics-modules a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  text-align: center;
+  font-size: 0.72rem;
+  font-style: italic;
+}
+
+.avionics-modules img {
+  flex: 1 1 0;
+  width: 100%;
+  min-height: 0;
+  max-height: none;
+  object-fit: contain;
+}
+
+.avionics-modules .avionics-backplate {
+  grid-row: span 2;
+}
+
+@media (max-width: 36em) {
+  .avionics-modules {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: clamp(7rem, 42vw, 10rem);
+  }
 }
 </style>
 
-<div align="center">
-  <table>
-    <!-- First Row -->
-    <tr>
-      <td align="center" style="vertical-align: middle;">
-        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/machtmu/4in-sensors/refs/heads/main/images/board.front.png" alt="Sensors module" />
-        <br />
-        <a href="PCB-Modules/sensors/"><i>Sensors</i></a>
-      </td>
-      <td align="center" style="vertical-align: middle;">
-        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/machtmu/4in-power/refs/heads/main/images/board.front.png" alt="Power module" />
-        <br />
-        <a href="PCB-Modules/power/"><i>Power</i></a>
-      </td>
-      <td align="center" style="vertical-align: middle;">
-        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/machtmu/4in-status/refs/heads/main/images/board.front.png" alt="Status module" />
-        <br />
-        <a href="PCB-Modules/status/"><i>Status</i></a>
-      </td>
-      <!-- Extra column cell with rowspan -->
-      <td rowspan="2" align="center" style="vertical-align: middle;">
-        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/machtmu/4in-backplate/refs/heads/main/images/board.front.png" alt="Backplate module" />
-        <br />
-        <a href="PCB-Modules/backplate/"><i>Backplate</i></a>
-      </td>
-    </tr>
-    <!-- Second Row -->
-    <tr>
-      <td align="center" style="vertical-align: middle;">
-        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/machtmu/4in-powersim/refs/heads/main/images/board.front.png" alt="PowerSim module" />
-        <br />
-        <a href="PCB-Modules/powersim/"><i>PowerSim</i></a>
-      </td>
-      <td align="center" style="vertical-align: middle;">
-        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/machtmu/4in-recovery/refs/heads/main/images/board.front.png" alt="Recovery" />
-        <br />
-        <a href="PCB-Modules/recovery/"><i>Recovery</i></a>
-      </td>
-      <td align="center" style="vertical-align: middle;">
-        <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/machtmu/4in-antenna/refs/heads/main/images/board.front.png" alt="Antenna" />
-        <br />
-        <a href="PCB-Modules/antenna/"><i>Antenna</i></a>
-      </td>
-    </tr>
-  </table>
+<div class="avionics-modules">
+  <a href="PCB-Modules/sensors/">
+    <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/machtmu/4in-sensors/refs/heads/main/images/board.front.png" alt="">
+    <span>Sensors</span>
+  </a>
+  <a href="PCB-Modules/power/">
+    <img loading="lazy" decoding="async" src="/SPRINT/avionics/archive/old/PCB-Modules/power/0.0.2/thumbnail.jpg" alt="">
+    <span>Power 0.0.2</span>
+  </a>
+  <a href="PCB-Modules/status/">
+    <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/machtmu/4in-status/refs/heads/main/images/board.front.png" alt="">
+    <span>Status</span>
+  </a>
+  <a class="avionics-backplate" href="PCB-Modules/backplate/">
+    <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/machtmu/4in-backplate/refs/heads/main/images/board.front.png" alt="">
+    <span>Backplate</span>
+  </a>
+  <a href="PCB-Modules/powersim/">
+    <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/machtmu/4in-powersim/refs/heads/main/images/board.front.png" alt="">
+    <span>PowerSim</span>
+  </a>
+  <a href="PCB-Modules/recovery/">
+    <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/machtmu/4in-recovery/refs/heads/main/images/board.front.png" alt="">
+    <span>Recovery</span>
+  </a>
+  <a href="PCB-Modules/antenna/">
+    <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/machtmu/4in-antenna/refs/heads/main/images/board.front.png" alt="">
+    <span>Antenna</span>
+  </a>
 </div>
 
 <div align="center" style="display:flex; justify-content:center; gap:12px; flex-wrap:wrap; align-items:center;">

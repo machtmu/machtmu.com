@@ -1,7 +1,7 @@
 ---
 title: Hot Fire Test - August 6th, 2026
 description: A failed ignition attempt and an 8.2-second Seraphina hot fire on August 6th, 2026, with pressure, thrust and tank-mass telemetry.
-image: https://machtmu.com/Seraphina/aug-6-hotfire/seraphina-hotfire-team.webp
+image: https://machtmu.com/assets/share/seraphina-aug-6-hotfire.jpg
 ---
 
 # Seraphina Hot Fire Test - August 6th, 2026
@@ -58,5 +58,5 @@ The logger wrote rows at approximately 37.1 Hz, but several rows repeated unchan
 ## Team Photo
 
 <figure style="margin:2rem auto; display:flex; flex-direction:column; align-items:center; justify-content:center; width:100%; text-align:center;">
-  <img src="/Seraphina/aug-6-hotfire/seraphina-hotfire-team.webp" alt="Seraphina team at the August 6th, 2026 hot fire test" loading="lazy" decoding="async" style="width:100%; max-width:1000px; height:auto; border-radius:8px; display:block; margin:0 auto; object-fit:cover;">
+  <img class="report-photo" src="/Seraphina/aug-6-hotfire/seraphina-hotfire-team.webp" alt="Seraphina team at the August 6th, 2026 hot fire test" loading="lazy" decoding="async">
 </figure>
