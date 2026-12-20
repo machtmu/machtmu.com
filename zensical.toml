@@ -55,6 +55,7 @@ extra_javascript = [
   "js/home.js",
   "js/site.js",
   "js/explore.js",
+  "js/traffic.js",
 ]
 
 
