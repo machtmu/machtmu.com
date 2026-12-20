@@ -1,4 +1,6 @@
 (() => {
+  if (location.origin !== "https://machtmu.com") return;
+
   const referrer = document.referrer ? new URL(document.referrer).hostname : '';
   const referralGroups = {
     'tmu-rocketry': /(^|\.)tmurocketry\.com$/,
