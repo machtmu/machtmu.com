@@ -11,7 +11,7 @@ from playwright.sync_api import sync_playwright
 
 
 NAMES = ['Julia Puszynska', 'Tobechukwu Okoh', 'Samuel Li', 'Harsh Trivedi'
-         'Jonathan Al-Hinn', Kasper Pajak', 'Madison Warren']
+         'Jonathan Al-Hinn', 'Kasper Pajak', 'Madison Warren']
 LANDMARKS = json.loads(Path(__file__).with_name('team_portrait_landmarks.json').read_text())
 
 

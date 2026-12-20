@@ -37,7 +37,7 @@ Meet the people leading and building MACH, Toronto Metropolitan University's stu
     <li>
       <a class="team-portrait team-portrait--harsh" href="https://ca.linkedin.com/in/harsh-trivedi-119b1627b">
         <img src="/assets/images/leads/Harsh-Structures-Lead-studio.webp" alt="Harsh Trivedi" width="1086" height="1448" loading="lazy" decoding="async" data-display-original data-portrait-delivery="110" sizes="(max-width: 760px) calc(68.75vw - 30.25px), (max-width: 1220px) calc(36.6667vw - 26.4px), 420.933px">
-        <span class="team-portrait-caption"><strong>c</strong><em>Structures Lead</em></span>
+        <span class="team-portrait-caption"><strong>Harsh Trivedi</strong><em>Structures Lead</em></span>
       </a>
     </li>
     <li>
