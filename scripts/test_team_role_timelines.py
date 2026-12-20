@@ -33,7 +33,7 @@ class TeamRoleTimelineTests(unittest.TestCase):
                               TEAM.read_text())
         self.assertEqual([(html.unescape(name), html.unescape(role)) for name, role in overlays], [
             ('Julia Puszynska', 'Team Captain'), ('Tobechukwu Okoh', 'Propulsion Lead'),
-            ('Samuel Li', 'Operations Director'), ('Harsh Trivedi', 'Structures Officer'), ('Jonathan Al-Hinn', 'Safety Officer'),
+            ('Samuel Li', 'Operations Director'), ('Harsh Trivedi', 'Structures Lead'), ('Jonathan Al-Hinn', 'Safety Officer'),
             ('Kasper Pajak', 'Electrical & Integration Lead'), ('Madison Warren', 'Media & Logistics Lead')])
         self.assertNotIn('team-portrait-history', TEAM.read_text())
 
