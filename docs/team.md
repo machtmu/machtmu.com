@@ -35,6 +35,12 @@ Meet the people leading and building MACH, Toronto Metropolitan University's stu
       </a>
     </li>
     <li>
+      <a class="team-portrait team-portrait--harsh" href="https://ca.linkedin.com/in/harsh-trivedi-119b1627b">
+        <img src="/assets/images/leads/Harsh-Structures-Lead-studio.webp" alt="Harsh Trivedi" width="1086" height="1448" loading="lazy" decoding="async" data-display-original data-portrait-delivery="110" sizes="(max-width: 760px) calc(68.75vw - 30.25px), (max-width: 1220px) calc(36.6667vw - 26.4px), 420.933px">
+        <span class="team-portrait-caption"><strong>Harsh Trivedi</strong><em>Structures Lead</em></span>
+      </a>
+    </li>
+    <li>
       <a class="team-portrait team-portrait--jonathan" href="https://www.linkedin.com/in/jonathan-al-hinn/">
         <img src="/assets/images/leads/Jonathan-Al-Hinn-lighting-v3-studio.webp" alt="Jonathan Al-Hinn" width="1086" height="1448" loading="lazy" decoding="async" data-display-original data-portrait-delivery="110" sizes="(max-width: 760px) calc(68.75vw - 30.25px), (max-width: 1220px) calc(36.6667vw - 26.4px), 420.933px">
         <span class="team-portrait-caption"><strong>Jonathan Al-Hinn</strong><em>Safety Officer</em></span>
@@ -43,7 +49,7 @@ Meet the people leading and building MACH, Toronto Metropolitan University's stu
     <li>
       <a class="team-portrait team-portrait--kasper" href="https://www.linkedin.com/in/kasper-pajak-462435282/">
         <img src="/assets/images/leads/Kasper-Mission-Control-studio.webp" alt="Kasper Pajak" width="1254" height="1254" loading="lazy" decoding="async" data-display-original data-portrait-delivery="152.37" sizes="(max-width: 760px) calc(95.2313vw - 41.9018px), (max-width: 1220px) calc(50.79vw - 36.5688px), 583.069px">
-        <span class="team-portrait-caption"><strong>Kasper Pajak</strong><em>Electrical Lead</em></span>
+        <span class="team-portrait-caption"><strong>Kasper Pajak</strong><em>Electrical & Integration Lead</em></span>
       </a>
     </li>
     <li>

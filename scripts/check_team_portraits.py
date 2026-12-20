@@ -10,7 +10,7 @@ from PIL import Image, ImageStat
 from playwright.sync_api import sync_playwright
 
 
-NAMES = ['Julia Puszynska', 'Tobechukwu Okoh', 'Samuel Li',
+NAMES = ['Julia Puszynska', 'Tobechukwu Okoh', 'Samuel Li', 'Harsh Trivedi'
          'Jonathan Al-Hinn', 'Kasper Pajak', 'Madison Warren']
 LANDMARKS = json.loads(Path(__file__).with_name('team_portrait_landmarks.json').read_text())
 
@@ -18,7 +18,7 @@ LANDMARKS = json.loads(Path(__file__).with_name('team_portrait_landmarks.json').
 def check(page, base, width):
     page.goto(base + '/team/', wait_until='domcontentloaded')
     images = page.locator('.team-portrait img')
-    assert images.count() == 6
+    assert images.count() == 7
     for image in images.all():
         image.scroll_into_view_if_needed()
         image.evaluate('i => i.decode()')

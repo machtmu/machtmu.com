@@ -72,6 +72,13 @@
   --portrait-eye-line: 37.363%;
 }
 
+.md-typeset .team-portraits .team-portrait--harsh {
+  --portrait-width: 110%;
+  --portrait-subject-center: 54.5%;
+  --portrait-eye-lift: -28.108%;
+  --portrait-eye-line: 37.083%;
+}
+
 .md-typeset .team-portraits .team-portrait--jonathan {
   --portrait-width: 110%;
   --portrait-subject-center: 54.5%;
