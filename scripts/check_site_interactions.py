@@ -262,7 +262,7 @@ with sync_playwright() as p:
     assert page.locator('.former-members-grid .former-member-card').count()==31
     assert 'Milad Hemmat' in former and 'Milad Hemmat' not in current
     cards=page.locator('.team-leads li')
-    expected=[('Julia Puszynska','Team Captain'),('Tobechukwu Okoh','Propulsion Lead'),('Samuel Li','Operations Director'),('Jonathan Al-Hinn','Safety Officer'),('Kasper Pajak','Electrical Lead'),('Madison Warren','Media & Logistics Lead')]
+    expected=[('Julia Puszynska','Team Captain'),('Tobechukwu Okoh','Propulsion Lead'),('Samuel Li','Operations Director'),('Harsh Trivedi','Structures Lead'),('Jonathan Al-Hinn','Safety Officer'),('Kasper Pajak','Electrical & Integration Lead'),('Madison Warren','Media & Logistics Lead')]
     assert cards.count()==len(expected)
     for card,(name,role) in zip(cards.all(),expected):
      assert card.locator('strong').inner_text()==name

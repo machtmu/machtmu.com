@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data/team-role-timelines.json'
 TEAM = ROOT / 'docs/team.md'
 CURRENT_PORTRAITS = {
-    'Julia Puszynska': 'julia', 'Tobechukwu Okoh': 'toby', 'Samuel Li': 'samuel',
+    'Julia Puszynska': 'julia', 'Tobechukwu Okoh': 'toby', 'Samuel Li': 'samuel', 'Harsh Trivedi': 'harsh',
     'Jonathan Al-Hinn': 'jonathan', 'Kasper Pajak': 'kasper', 'Madison Warren': 'madison',
 }
 
